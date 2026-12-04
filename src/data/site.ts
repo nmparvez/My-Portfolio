@@ -1,0 +1,126 @@
+// All homepage content lives here. Edit this file to update the site.
+
+export const profile = {
+  name: "Nadim Mahmud Parvez",
+  shortName: "Nadim",
+  logo: "nadim.",
+  role: "Product Designer",
+  tag: "PRODUCT DESIGNER (UX/UI) — SAAS, HRMS & ERP",
+  status: "Open to work · Remote / Hybrid",
+  email: "hello.nadim.uiux@gmail.com",
+  linkedin: "https://www.linkedin.com/in/nadim-mahmud-parvez/",
+  cv: "/Nadim_Mahmud_Parvez_CV.pdf",
+  intro:
+    "4+ years turning complex enterprise workflows into simple products — for ActionAid, BSRM, Edotco and Sheba. Currently the sole product designer at UpscaleBD.",
+  socials: [
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/nadim-mahmud-parvez/" },
+    { label: "Dribbble", href: "#" },
+    { label: "Behance", href: "#" },
+  ],
+};
+
+export const nav = [
+  { label: "Work", href: "#work" },
+  { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const stats = [
+  { value: 4, suffix: "+", label: "Years designing products" },
+  { value: 12, suffix: "+", label: "Products & modules designed" },
+  { value: 3, suffix: "", label: "Enterprise clients" },
+  { value: 18, suffix: "K+", label: "Telecom towers on Power Genie" },
+];
+
+export const about = {
+  paragraphs: [
+    "I’m Nadim — a Product Designer (UX/UI) with 4+ years of experience designing SaaS and enterprise products for NGO, telecom, manufacturing and HR clients: HRMS, ERP, payroll, procurement, case management and field operations.",
+    "I own design end to end — requirement analysis and user research, user flows and information architecture, wireframes, high-fidelity UI, interactive prototypes, then developer handoff and design QA. I work directly with operations managers, PMs and developers.",
+  ],
+  facts: [
+    { label: "BASED IN", value: "Rajshahi, Bangladesh" },
+    { label: "WORKS", value: "Remote · Hybrid · On-site" },
+    { label: "CURRENTLY", value: "UX Designer @ UpscaleBD" },
+    { label: "FOCUS", value: "HRMS · ERP · B2B SaaS" },
+  ],
+};
+
+export const services = [
+  { title: "Product design", body: "End-to-end UX/UI for SaaS and enterprise products — from requirement analysis and user flows to polished, build-ready interfaces." },
+  { title: "Workflow & IA", body: "Turning multi-step, multi-role processes — approvals, payroll, procurement — into clear flows and information architecture." },
+  { title: "UX audits", body: "Usability reviews and interface evaluations that find friction, cut complexity and give teams a clear list of fixes." },
+  { title: "Design systems", body: "Consistent, reusable UI components and patterns across modules, so products stay coherent as they grow." },
+  { title: "Dashboards & web apps", body: "Responsive admin panels, dashboards and data-heavy screens that stay readable on any device." },
+  { title: "Mobile app design", body: "Field-ready mobile experiences — like Power Genie for 18,000+ telecom towers — designed for real-world use." },
+];
+
+export type Project = {
+  title: string;
+  desc: string;
+  year: string;
+  tags: string[];
+  tint: string;
+  href?: string;
+};
+
+export const projects: Project[] = [
+  { title: "Power Genie — Field Ops", desc: "Ride-hailing-style field operations for 18,000+ telecom towers. Vendor payments: 60 days → 2 days.", year: "2025", tags: ["Edotco", "IoT · Field ops", "UX/UI"], tint: "#E2E0EE" },
+  { title: "ActionAid ERP Suite", desc: "ERP, case management, payroll & procurement with multi-role approval flows", year: "2025", tags: ["ActionAid Bangladesh", "ERP", "UX/UI"], tint: "#DCE5E0" },
+  { title: "HRx, DigiGO & attendX", desc: "End-to-end UX/UI for HR SaaS — attendance, leave, shifts, payroll", year: "2025", tags: ["UpscaleBD", "HR SaaS", "Sole designer"], tint: "#E9E4DA" },
+  { title: "BSRM Dealer Management", desc: "Dealer onboarding, payment tracking & operations workflows", year: "2025", tags: ["BSRM", "B2B", "UX/UI"], tint: "#EFE3D9" },
+];
+
+export const workplaces = [
+  { name: "UpscaleBD Ltd.", meta: "UX DESIGNER · 2025—NOW", body: "Sole product designer for SaaS & enterprise products across NGO, telecom, manufacturing and HR." },
+  { name: "ActionAid Bangladesh", meta: "CLIENT · ERP SUITE", body: "ERP, case management, payroll and procurement with multi-role approval workflows." },
+  { name: "Edotco", meta: "CLIENT · POWER GENIE", body: "Field-operations platform for 18,000+ telecom towers." },
+  { name: "BSRM", meta: "CLIENT · DEALER MANAGEMENT", body: "Dealer onboarding, payment tracking and operations workflows." },
+  { name: "Sheba Platform", meta: "CLIENT · HR & OPS TOOLS", body: "Pulse ticketing, Bondhu income platform, scheduling and vendor management." },
+  { name: "MAAC", meta: "UX DESIGNER · 2024", body: "ERP and workflow screens, usability reviews and IA rework." },
+  { name: "KLwebco", meta: "JUNIOR UX DESIGNER · 2023—24", body: "CMS platforms, dashboards and admin tools for a US-based company." },
+  { name: "UI Crafts", meta: "UX DESIGNER INTERN · 2022", body: "Web and mobile interfaces, wireframes and user flows for client projects." },
+];
+
+export const experience = [
+  { dates: "Jan 2025 — Present", current: true, role: "UX Designer", company: "UpscaleBD Ltd. · Dhaka · Hybrid", body: "Sole UX/Product Designer for SaaS and enterprise products across NGO, telecom, manufacturing and HR — owning design from research to dev handoff. Key work: ActionAid ERP suite, HRx / DigiGO / attendX, Power Genie for Edotco, BSRM DMS and Sheba Platform HR tools." },
+  { dates: "Oct 2024 — Dec 2024", current: false, role: "UX Designer", company: "Market Access Analytics & Consulting (MAAC) · Remote", body: "Designed ERP and workflow-management screens, responsive dashboards and mobile views. Ran usability reviews and reworked IA and navigation to cut complexity." },
+  { dates: "Mar 2023 — Aug 2024", current: false, role: "Junior UX Designer", company: "KLwebco · Dhaka (US company branch)", body: "Designed CMS platforms, dashboards and admin interfaces for content, media, forms, events, donors and e-commerce. Optimised user flows, wireframes and prototypes." },
+  { dates: "Jan 2022 — Nov 2022", current: false, role: "UX Designer (Intern)", company: "UI Crafts · Remote", body: "Designed web and mobile interfaces in Figma — wireframes, user flows and responsive layouts — alongside senior designers and developers." },
+];
+
+export const skills = [
+  { title: "DESIGN", items: ["UX design", "UI design", "UX audit", "Workflow analysis", "User journey mapping", "Information architecture", "User flows", "Wireframing", "Prototyping", "Usability reviews", "Responsive web", "Mobile app design", "UI patterns"] },
+  { title: "PRODUCT AREAS", items: ["HRMS", "ERP", "Payroll", "Procurement", "Case management", "Dealer management", "CMS", "SaaS dashboards", "B2B & B2C"] },
+];
+
+// Replace `mark` with an official logo (put SVGs in /public/logos and set `logo`).
+export const tools: { name: string; mark: string; tint: string; logo?: string }[] = [
+  { name: "Claude", mark: "C", tint: "#E7DCCF" },
+  { name: "ChatGPT", mark: "G", tint: "#E5E5E0" },
+  { name: "Figma", mark: "F", tint: "#ECE3F3" },
+  { name: "FigJam", mark: "FJ", tint: "#E3EEE5" },
+  { name: "Framer", mark: "Fr", tint: "#E2E6F3" },
+  { name: "GitHub", mark: "GH", tint: "#E5E5E0" },
+  { name: "Vercel", mark: "V", tint: "#E5E5E0" },
+  { name: "Photoshop", mark: "Ps", tint: "#DFE8F4" },
+  { name: "Illustrator", mark: "Ai", tint: "#F4E8DA" },
+];
+
+export const process = [
+  { title: "Research", body: "Requirement analysis, stakeholder talks and user research." },
+  { title: "Structure", body: "User flows, information architecture and multi-role approval logic." },
+  { title: "Design", body: "Wireframes → high-fidelity UI → interactive prototypes." },
+  { title: "Ship", body: "Developer handoff, design QA and usability reviews." },
+];
+
+export const education = {
+  degree: "Bachelor of Social Science (Political Science)",
+  school: "National University, Bangladesh",
+  status: "Currently pursuing",
+  training: [
+    { title: "User Psychology", by: "Uxcel" },
+    { title: "Advanced UX Design", by: "Learn UI/UX with Tahmid Hasan" },
+    { title: "UX/UI Design for Mobile & Web (incl. HTML/CSS)", by: "Udemy" },
+  ],
+};

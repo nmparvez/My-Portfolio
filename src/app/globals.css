@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f7f7f4;
+  --color-ink: #111111;
+  --color-muted: #6b6b6b;
+  --color-line: #d9d9d4;
+  --color-chip: #ecece7;
+  --color-soft: #f3f3ef;
+  --color-accent: #ff5a1f;
+  --color-success: #15803d;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+}
+
+@layer base {
+  html {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: var(--color-accent);
+    color: #fff;
+  }
+}
+
+/* Dashed rails used across the grid layout */
+@utility dash-t { border-top: 1px dashed var(--color-line); }
+@utility dash-b { border-bottom: 1px dashed var(--color-line); }
+@utility dash-l { border-left: 1px dashed var(--color-line); }
+@utility dash-r { border-right: 1px dashed var(--color-line); }
+@utility dash-none-b { border-bottom-width: 0; }
+@utility dash-none-r { border-right-width: 0; }
+
+/* Lenis smooth scroll */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+/* Infinite marquee helper */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
