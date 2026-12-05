@@ -13,11 +13,11 @@ export function Button({
   external?: boolean;
 }) {
   const base =
-    "group inline-flex items-center gap-2 rounded-full px-[22px] py-[14px] text-[15px] font-medium transition-all duration-300 active:scale-[0.97]";
+    "group inline-flex items-center gap-2 rounded-full px-[22px] py-[14px] text-body-sm font-medium transition-all duration-300 active:scale-[0.97]";
   const styles =
     variant === "primary"
       ? "bg-ink text-white hover:bg-accent"
-      : "bg-white text-ink border border-line hover:border-ink";
+      : "bg-surface text-ink border border-line hover:border-ink";
   return (
     <a
       href={href}
@@ -42,21 +42,21 @@ export function Chip({
   dot?: boolean;
 }) {
   const tones = {
-    outline: "bg-white border border-line text-ink",
+    outline: "bg-surface border border-line text-ink",
     soft: "bg-soft text-ink",
-    success: "bg-[#E9F7EE] text-success",
-    accent: "bg-[#FFF1EA] text-accent",
+    success: "bg-success-subtle text-success",
+    accent: "bg-accent-subtle text-accent",
   };
   return (
-    <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] ${tones[tone]}`}>
-      {dot && <span className="size-1.5 rounded-full bg-[#22C55E]" />}
+    <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-tag ${tones[tone]}`}>
+      {dot && <span className="size-1.5 rounded-full bg-online" />}
       {children}
     </span>
   );
 }
 
 export function SectionLabel({ children }: { children: ReactNode }) {
-  return <p className="font-mono text-[13px] tracking-[0.04em] text-muted">{children}</p>;
+  return <p className="font-mono text-label text-muted">{children}</p>;
 }
 
 /** Section heading: label + split-text title (wrap the accent word in *asterisks*). */
@@ -79,9 +79,9 @@ export function SectionHead({
         text={title}
         effect="mask"
         stagger={0.06}
-        className="max-w-[900px] text-[40px] sm:text-[56px] font-medium leading-[1.05] tracking-[-0.04em]"
+        className="max-w-[900px] text-[40px] sm:text-h2 font-medium"
       />
-      {sub && <p className="max-w-[620px] text-lg leading-[1.55] text-muted">{sub}</p>}
+      {sub && <p className="max-w-[620px] text-lead text-muted">{sub}</p>}
     </div>
   );
 }

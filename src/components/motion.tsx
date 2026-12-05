@@ -9,7 +9,13 @@ type Trigger = "load" | "scroll";
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 function itemVariants(effect: Effect, reduced: boolean): Variants {
-  if (reduced) return { hidden: { opacity: 0 }, show: { opacity: 1, transition: { duration: 0.4 } } };
+  // Reduced motion: plain fade. "show" also resets filter/y so nothing stays stuck
+  // if the server rendered the full-motion variant first.
+  if (reduced)
+    return {
+      hidden: { opacity: 0, filter: "blur(0px)", y: 0 },
+      show: { opacity: 1, filter: "blur(0px)", y: 0, transition: { duration: 0.4 } },
+    };
   switch (effect) {
     case "blur":
       return {
@@ -86,7 +92,7 @@ export function AnimatedText({
 
   const renderUnit = (content: string, key: string, isAccent: boolean) => {
     const cls = isAccent ? accentClassName : undefined;
-    if (effect === "mask" && !reduced) {
+    if (effect === "mask") {
       return (
         <span key={key} className="inline-block overflow-hidden align-bottom pb-[0.08em] -mb-[0.08em]">
           <motion.span variants={variants} className={`inline-block ${cls ?? ""}`}>{content}</motion.span>
@@ -265,7 +271,8 @@ export function Counter({ value, suffix = "", className }: { value: number; suff
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "0px 0px -10% 0px" });
   const reduced = useReducedMotion();
-  const [display, setDisplay] = useState(reduced ? value : 0);
+  // Always start at 0 so server and client render the same markup (no hydration mismatch).
+  const [display, setDisplay] = useState(0);
 
   useEffect(() => {
     if (!inView || reduced) { if (reduced) setDisplay(value); return; }

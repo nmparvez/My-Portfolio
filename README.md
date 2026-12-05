@@ -25,6 +25,23 @@ Change it there; no need to touch the components.
 - Official tool logos: put SVGs in `public/logos/` and set `logo` in the `tools` array
 - Dribbble / Behance links in `profile.socials`
 
+## Design system
+
+Live docs at **`/design-system`** (colors, type scale, spacing, radius, shadow, components, rules).
+
+Tokens live in `src/app/globals.css` (`@theme`) and use the **same names as the Figma variables and text styles**
+(collections `Portfolio / Color` and `Portfolio / Dimension`):
+
+| Figma | Code |
+|---|---|
+| `color/accent` | `text-accent`, `bg-accent`, `var(--color-accent)` |
+| `spacing/section` | `py-section`, `var(--spacing-section)` |
+| `radius/xl` | `rounded-xl` |
+| `Heading/H2` | `text-h2` |
+| `Shadow/Card` | `shadow-card` |
+
+Avoid naming a font-size token the same as a colour token (e.g. `text-chip`) — Tailwind can't tell them apart.
+
 ## Animations
 
 `src/components/motion.tsx`
