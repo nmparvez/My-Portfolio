@@ -96,17 +96,16 @@ export const skills = [
   { title: "PRODUCT AREAS", items: ["HRMS", "ERP", "Payroll", "Procurement", "Case management", "Dealer management", "CMS", "SaaS dashboards", "B2B & B2C"] },
 ];
 
-// Replace `mark` with an official logo (put SVGs in /public/logos and set `logo`).
-export const tools: { name: string; mark: string; tint: string; logo?: string }[] = [
-  { name: "Claude", mark: "C", tint: "#E7DCCF" },
-  { name: "ChatGPT", mark: "G", tint: "#E5E5E0" },
-  { name: "Figma", mark: "F", tint: "#ECE3F3" },
-  { name: "FigJam", mark: "FJ", tint: "#E3EEE5" },
-  { name: "Framer", mark: "Fr", tint: "#E2E6F3" },
-  { name: "GitHub", mark: "GH", tint: "#E5E5E0" },
-  { name: "Vercel", mark: "V", tint: "#E5E5E0" },
-  { name: "Photoshop", mark: "Ps", tint: "#DFE8F4" },
-  { name: "Illustrator", mark: "Ai", tint: "#F4E8DA" },
+// Tool logos live in /public/logos (exported from the Figma "Logos" frame).
+export const tools: { name: string; logo: string }[] = [
+  { name: "Claude", logo: "/logos/claude.svg" },
+  { name: "ChatGPT", logo: "/logos/chatgpt.svg" },
+  { name: "Figma", logo: "/logos/figma.svg" },
+  { name: "Framer", logo: "/logos/framer.svg" },
+  { name: "GitHub", logo: "/logos/github.svg" },
+  { name: "Vercel", logo: "/logos/vercel.png" },
+  { name: "Photoshop", logo: "/logos/photoshop.svg" },
+  { name: "Illustrator", logo: "/logos/illustrator.svg" },
 ];
 
 export const process = [

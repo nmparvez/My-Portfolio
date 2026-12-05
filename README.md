@@ -22,7 +22,7 @@ Change it there; no need to touch the components.
 - `public/Nadim_Mahmud_Parvez_CV.pdf` — the "Download CV" buttons link here
 
 - Real project images in place of the screen mocks (`ProjectCard`)
-- Official tool logos: put SVGs in `public/logos/` and set `logo` in the `tools` array
+- Tool logos are in `public/logos/` (from the Figma "Logos" frame) — add a file and an entry in `tools` to show more
 - Dribbble / Behance links in `profile.socials`
 
 ## Design system

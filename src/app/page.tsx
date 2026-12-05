@@ -302,14 +302,12 @@ function AiTools() {
           Not a novelty — a daily practice. These are the tools I use to move from a messy requirement to a shipped, working product.
         </p>
       </div>
-      <Stagger className="flex flex-wrap gap-4 gap-y-6" stagger={0.06}>
+      <Stagger className="grid grid-cols-3 gap-4 gap-y-6 sm:flex sm:flex-wrap" stagger={0.06}>
         {tools.map((t) => (
           <StaggerItem key={t.name} effect="fade-up" className="flex-col items-center gap-3.5">
-            <span
-              className="flex size-24 items-center justify-center border border-line text-[26px] font-semibold transition-transform duration-300 hover:-translate-y-1 sm:size-28 sm:text-[30px]"
-              style={{ backgroundColor: t.tint }}
-            >
-              {t.logo ? <img src={t.logo} alt="" className="size-12 object-contain" /> : t.mark}
+            <span className="flex size-20 items-center justify-center border border-line bg-chip transition-transform duration-300 ease-out-expo hover:-translate-y-1 sm:size-28">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={t.logo} alt={`${t.name} logo`} className="size-10 object-contain sm:size-14" loading="lazy" />
             </span>
             <span className="font-mono text-caption tracking-[0.08em] text-muted">{t.name.toUpperCase()}</span>
           </StaggerItem>
