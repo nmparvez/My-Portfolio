@@ -20,7 +20,7 @@ Change it there; no need to touch the components.
 ## Still to add
 
 - `public/Nadim_Mahmud_Parvez_CV.pdf` — the "Download CV" buttons link here
-- Your photo in the About section (`src/app/page.tsx`, search "Your photo here")
+
 - Real project images in place of the screen mocks (`ProjectCard`)
 - Official tool logos: put SVGs in `public/logos/` and set `logo` in the `tools` array
 - Dribbble / Behance links in `profile.socials`

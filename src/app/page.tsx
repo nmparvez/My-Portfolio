@@ -4,6 +4,7 @@ import {
 } from "@/data/site";
 import { AnimatedText, Counter, Reveal, Stagger, StaggerItem } from "@/components/motion";
 import { Button, Chip, SectionHead, SectionLabel } from "@/components/ui";
+import Image from "next/image";
 import CopyEmail from "@/components/CopyEmail";
 
 const SECTION = "px-6 py-20 sm:px-10 lg:px-16 lg:py-[110px]";
@@ -132,10 +133,16 @@ function Stats() {
 function About() {
   return (
     <section id="about" className={`dash-b grid gap-12 lg:grid-cols-[420px_1fr] lg:gap-16 ${SECTION}`}>
-      <Reveal className="relative aspect-[420/520] w-full overflow-hidden rounded-[20px] bg-gradient-to-br from-[#EDE7DF] to-[#D8CFC4]">
-        {/* Replace with: <Image src="/nadim.jpg" alt="Nadim Mahmud Parvez" fill className="object-cover" /> */}
-        <span className="absolute left-6 top-6 rounded-full bg-white px-3 py-1.5 font-mono text-xs text-muted">Your photo here</span>
-        <span className="absolute bottom-10 right-6 -rotate-[4deg] rounded-full bg-accent px-4 py-2.5 text-sm font-medium text-white transition-transform duration-300 hover:rotate-0">
+      <Reveal className="group relative aspect-[420/520] w-full overflow-hidden rounded-[20px] bg-ink">
+        <Image
+          src="/nadim.jpg"
+          alt="Portrait of Nadim Mahmud Parvez"
+          fill
+          sizes="(min-width: 1024px) 420px, 100vw"
+          className="object-cover object-[50%_20%] transition-transform duration-700 ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-[1.03]"
+          priority={false}
+        />
+        <span className="absolute bottom-10 right-6 -rotate-[4deg] rounded-full bg-accent px-4 py-2.5 text-sm font-medium text-white shadow-lg transition-transform duration-300 group-hover:rotate-0">
           Sole designer @ UpscaleBD
         </span>
       </Reveal>
