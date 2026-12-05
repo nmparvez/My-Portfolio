@@ -2,7 +2,7 @@ import {
   about, education, experience, nav, process, profile, projects, services, skills, stats, tools, workplaces,
   type Project,
 } from "@/data/site";
-import { AnimatedText, Counter, Reveal, Stagger, StaggerItem } from "@/components/motion";
+import { AnimatedText, Counter, Reveal, RotatingWords, Stagger, StaggerItem } from "@/components/motion";
 import { Button, Chip, SectionHead, SectionLabel } from "@/components/ui";
 import Image from "next/image";
 import CopyEmail from "@/components/CopyEmail";
@@ -89,7 +89,7 @@ function Hero() {
         </StaggerItem>
         {words("a")}
         <StaggerItem ariaHidden className="rounded-full bg-ink px-5 py-2 text-[28px] tracking-[-0.03em] text-white transition-transform duration-300 hover:-rotate-2 sm:px-7 sm:py-3 sm:text-[44px]">
-          {profile.role}
+          <RotatingWords words={profile.roles} />
         </StaggerItem>
         {words("who turns complex systems into")}
         <StaggerItem ariaHidden className="font-serif italic text-accent text-[1.14em] tracking-normal">simple</StaggerItem>

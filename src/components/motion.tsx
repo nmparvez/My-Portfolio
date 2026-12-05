@@ -1,7 +1,7 @@
 "use client";
 
 import { createElement, Fragment, useEffect, useRef, useState, type ReactNode } from "react";
-import { animate, motion, useInView, useReducedMotion, type Variants } from "motion/react";
+import { animate, AnimatePresence, motion, useInView, useReducedMotion, type Variants } from "motion/react";
 
 export type Effect = "blur" | "fade-up" | "mask";
 type Trigger = "load" | "scroll";
@@ -178,6 +178,59 @@ export function StaggerItem({
     <motion.span aria-hidden={ariaHidden} variants={itemVariants(effect === "mask" ? "fade-up" : effect, reduced)} className={`inline-flex ${className ?? ""}`}>
       {children}
     </motion.span>
+  );
+}
+
+/**
+ * Cycles through words with a blur crossfade inside a fixed-width slot.
+ * Decorative only — keep the real role in the parent's aria-label.
+ */
+export function RotatingWords({
+  words,
+  interval = 2600,
+  startDelay = 1800,
+  className,
+}: {
+  words: string[];
+  interval?: number;
+  startDelay?: number;
+  className?: string;
+}) {
+  const reduced = useReducedMotion();
+  const [index, setIndex] = useState(0);
+
+  useEffect(() => {
+    if (reduced || words.length < 2) return;
+    let timer: ReturnType<typeof setInterval>;
+    const start = setTimeout(() => {
+      setIndex((i) => (i + 1) % words.length);
+      timer = setInterval(() => setIndex((i) => (i + 1) % words.length), interval);
+    }, startDelay);
+    return () => {
+      clearTimeout(start);
+      clearInterval(timer);
+    };
+  }, [reduced, words.length, interval, startDelay]);
+
+  // Size the slot to the longest word so the surrounding headline never reflows.
+  const longest = words.reduce((a, b) => (b.length > a.length ? b : a), "");
+
+  return (
+    <span className={`relative inline-grid overflow-hidden whitespace-nowrap ${className ?? ""}`} aria-hidden>
+      <span className="invisible col-start-1 row-start-1">{longest}</span>
+      <AnimatePresence initial={false}>
+        <motion.span
+          key={words[index]}
+          className="col-start-1 row-start-1 text-center"
+          initial={{ opacity: 0, filter: "blur(8px)", y: "40%" }}
+          animate={{ opacity: 1, filter: "blur(0px)", y: "0%" }}
+          exit={{ opacity: 0, filter: "blur(8px)", y: "-40%" }}
+          transition={{ duration: 0.5, ease: EASE }}
+        >
+          {words[index]}
+        </motion.span>
+      </AnimatePresence>
+    </span>
   );
 }
 
