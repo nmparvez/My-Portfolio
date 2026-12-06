@@ -35,6 +35,7 @@ Change it there; no need to touch the components.
 - `/work/actionaid-erp` — content in `src/data/case-actionaid.ts`, interactive parts in `src/components/case/`
 - `/work/actionaid-payroll` — content in `src/data/case-payroll.ts` (persona switcher, affinity board, payroll pipeline, allocation slider, draggable IA map)
 - `/work/somriddhi` — content in `src/data/case-somriddhi.ts`, interactive parts in `src/components/case/somriddhi/` (panel merge, role switcher, "before you pay" checklist, login toggle, OTP demo, AI review, phone with tabs)
+- `/work/ghuri` — concept; content in `src/data/case-ghuri.ts`, interactive parts in `src/components/case/ghuri/` (AI trip planner, booking flow phone, wallet picker, radius scale, shot strip)
   (Before/After switch, live check-in demo, dashboard tabs, decisions accordion, scroll progress bar).
 - Link a project card to its page with `href` in `projects` (`src/data/site.ts`).
 

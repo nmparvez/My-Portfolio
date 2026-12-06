@@ -9,7 +9,7 @@ import { Button, SectionHead, SectionLabel } from "@/components/ui";
 import ScrollProgress from "@/components/case/ScrollProgress";
 import DashboardTabs from "@/components/case/DashboardTabs";
 import { caseIcons } from "@/components/case/icons";
-import BanglaWord from "@/components/case/somriddhi/BanglaWord";
+import BanglaWord from "@/components/case/BanglaWord";
 import PanelMerge from "@/components/case/somriddhi/PanelMerge";
 import RoleWorkspace from "@/components/case/somriddhi/RoleWorkspace";
 import PayChecklist from "@/components/case/somriddhi/PayChecklist";

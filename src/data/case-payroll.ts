@@ -2,7 +2,7 @@
 // Source: Nadim's Figma case study frame "Enterprise Payroll Management System — ActionAid Bangladesh".
 
 export const meta = {
-  tag: "CASE STUDY · ENTERPRISE WEB APP · CONCEPT",
+  tag: "CASE STUDY · ENTERPRISE WEB APP · ACTIONAID BANGLADESH",
   title: "Turning payroll chaos into a *calm* monthly ritual.",
   intro:
     "ActionAid Bangladesh ran payroll for a large, distributed workforce on spreadsheets and email approvals. I redesigned it as one dependable platform — employee data, compensation, approvals, disbursement and reconciliation in a single, structured flow.",
@@ -10,7 +10,7 @@ export const meta = {
     { label: "CLIENT", value: "ActionAid Bangladesh" },
     { label: "ROLE", value: "Product Designer — end to end" },
     { label: "PLATFORM", value: "Enterprise web app, desktop-first" },
-    { label: "TYPE", value: "Concept project · NGO ERP" },
+    { label: "TYPE", value: "Client product · NGO ERP" },
   ],
   cover: "/projects/actionaid-payroll/cover.webp",
 };

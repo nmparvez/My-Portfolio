@@ -105,3 +105,8 @@ html.lenis, html.lenis body { height: auto; }
     transition-duration: 0.01ms !important;
   }
 }
+
+@keyframes ai-shift {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}

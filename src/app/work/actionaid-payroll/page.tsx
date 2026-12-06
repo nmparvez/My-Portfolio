@@ -251,7 +251,7 @@ export default function PayrollCaseStudy() {
 
           {/* Impact */}
           <section className={`${SECTION} flex flex-col gap-12`}>
-            <SectionHead accentClassName={GREEN_ACCENT} label="[12] IMPACT" title="What the redesign is *projected* to change." sub="Projected outcomes from the redesigned system — this is a concept project, not measured production data." />
+            <SectionHead accentClassName={GREEN_ACCENT} label="[12] IMPACT" title="What the redesign *changes*." sub="Expected outcomes for the finance and HR teams at ActionAid Bangladesh." />
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {impact.map((m, i) => (
                 <Reveal key={m.label} delay={i * 0.08}>

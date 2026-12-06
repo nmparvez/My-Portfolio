@@ -1,6 +1,6 @@
 "use client";
 
-import { createElement, Fragment, useEffect, useRef, useState, type ReactNode } from "react";
+import { createElement, Fragment, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { animate, AnimatePresence, motion, useInView, useReducedMotion, type Variants } from "motion/react";
 
 export type Effect = "blur" | "fade-up" | "mask";
@@ -246,16 +246,19 @@ export function Reveal({
   className,
   delay = 0,
   y = 24,
+  style,
 }: {
   children: ReactNode;
   className?: string;
   delay?: number;
   y?: number;
+  style?: CSSProperties;
 }) {
   const reduced = useReducedMotion();
   return (
     <motion.div
       className={className}
+      style={style}
       initial={{ opacity: 0, y: reduced ? 0 : y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "0px 0px -10% 0px" }}
