@@ -25,6 +25,11 @@ Change it there; no need to touch the components.
 - Tool logos are in `public/logos/` (from the Figma "Logos" frame) — add a file and an entry in `tools` to show more
 - Dribbble / Behance links in `profile.socials`
 
+## Work index
+
+- `/work` lists `allProjects` from `src/data/site.ts` with category filters and a Grid / List switch
+  (list view shows a sticky hover preview). `featured: true` projects also appear on the homepage.
+
 ## Case studies
 
 - `/work/actionaid-erp` — content in `src/data/case-actionaid.ts`, interactive parts in `src/components/case/`

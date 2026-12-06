@@ -3,8 +3,9 @@ import type { Project } from "@/data/site";
 
 /** Editorial project card — Figma component "Project Card / Editorial". */
 export default function ProjectCard({ project }: { project: Project }) {
+  const Wrapper = project.href ? "a" : "div";
   return (
-    <a href={project.href ?? "#work"} className="group flex flex-col gap-5">
+    <Wrapper {...(project.href ? { href: project.href } : {})} className="group flex flex-col gap-5">
       <div
         className="relative aspect-[560/400] overflow-hidden rounded-lg transition-transform duration-700 ease-out-expo group-hover:scale-[0.985]"
         style={{ backgroundColor: project.tint }}
@@ -31,9 +32,13 @@ export default function ProjectCard({ project }: { project: Project }) {
           </div>
           </>
         )}
-        <span className="absolute right-5 top-5 flex size-11 items-center justify-center rounded-full bg-ink text-white opacity-0 transition-all duration-500 group-hover:rotate-45 group-hover:opacity-100" aria-hidden>
-          ↑
-        </span>
+        {project.href ? (
+          <span className="absolute right-5 top-5 flex size-11 items-center justify-center rounded-full bg-ink text-white opacity-0 transition-all duration-500 group-hover:rotate-45 group-hover:opacity-100" aria-hidden>
+            ↑
+          </span>
+        ) : (
+          <span className="absolute left-5 top-5 rounded-full bg-surface/90 px-3 py-1.5 font-mono text-micro text-muted backdrop-blur">CASE STUDY SOON</span>
+        )}
       </div>
       <div className="flex items-start justify-between gap-6">
         <div className="flex flex-col gap-1.5">
@@ -47,6 +52,6 @@ export default function ProjectCard({ project }: { project: Project }) {
           <span key={t} className="rounded-full border border-line px-2.5 py-1 text-xs">{t}</span>
         ))}
       </div>
-    </a>
+    </Wrapper>
   );
 }

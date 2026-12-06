@@ -27,7 +27,7 @@ export default function ActionAidCaseStudy() {
       <header className="sticky top-0 z-50 bg-bg/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-5 sm:px-10 lg:px-20">
           <a href="/" className="text-[22px] font-semibold tracking-[-0.03em]">{profile.logo}</a>
-          <a href="/#work" className="group flex items-center gap-2 font-mono text-label text-muted hover:text-ink">
+          <a href="/work" className="group flex items-center gap-2 font-mono text-label text-muted hover:text-ink">
             <span className="transition-transform duration-300 group-hover:-translate-x-1" aria-hidden>←</span> ALL WORK
           </a>
         </div>
@@ -199,7 +199,7 @@ export default function ActionAidCaseStudy() {
             <AnimatedText as="h2" text="Have a messy workflow? Let's make it *simple*." effect="blur" className="max-w-[900px] text-[40px] font-medium leading-[1.05] tracking-[-0.04em] sm:text-h2" />
             <div className="flex flex-wrap justify-center gap-3">
               <Button href={`mailto:${profile.email}`}>Get in touch</Button>
-              <Button href="/#work" variant="secondary">More work</Button>
+              <Button href="/work" variant="secondary">More work</Button>
             </div>
           </section>
         </div>

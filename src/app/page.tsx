@@ -203,7 +203,7 @@ function SelectedWork() {
     <section id="work" className={`dash-b flex flex-col gap-14 ${SECTION}`}>
       <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
         <SectionHead label="[03] SELECTED WORK" title="Work that made complex *simple*." />
-        <Button href="#work" variant="secondary">All projects</Button>
+        <Button href="/work" variant="secondary">All projects</Button>
       </div>
       <div className="grid gap-x-8 gap-y-14 md:grid-cols-2">
         {projects.map((p, i) => (

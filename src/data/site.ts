@@ -22,7 +22,7 @@ export const profile = {
 };
 
 export const nav = [
-  { label: "Work", href: "#work" },
+  { label: "Work", href: "/work" },
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
@@ -57,24 +57,40 @@ export const services = [
   { title: "Mobile app design", body: "Field-ready mobile experiences — like Power Genie for 18,000+ telecom towers — designed for real-world use." },
 ];
 
+export type Category = "Enterprise" | "HR SaaS" | "Mobile" | "B2B" | "CMS" | "Personal";
+
 export type Project = {
   title: string;
   desc: string;
   year: string;
   tags: string[];
   tint: string;
+  /** Filters on the /work page. */
+  categories: Category[];
+  /** Shown on the homepage "Selected work" grid. */
+  featured?: boolean;
+  /** Link to a case study page; without it the card shows "Case study soon". */
   href?: string;
   /** Card thumbnail (in /public). Falls back to the screen mock when absent. */
   image?: string;
   imageAlt?: string;
 };
 
-export const projects: Project[] = [
-  { title: "Power Genie — Field Ops", desc: "Ride-hailing-style field operations for 18,000+ telecom towers. Vendor payments: 60 days → 2 days.", year: "2025", tags: ["Edotco", "IoT · Field ops", "UX/UI"], tint: "#E2E0EE" },
-  { title: "ActionAid ERP Suite", desc: "ERP, case management, payroll & procurement with multi-role approval flows", year: "2025", tags: ["ActionAid Bangladesh", "ERP", "UX/UI"], tint: "#F7F1F1", href: "/work/actionaid-erp", image: "/projects/actionaid/app-mockup.webp", imageAlt: "ActionAid ERP mobile app — splash, log in, Day In and Day Out screens" },
-  { title: "HRx, DigiGO & attendX", desc: "End-to-end UX/UI for HR SaaS — attendance, leave, shifts, payroll", year: "2025", tags: ["UpscaleBD", "HR SaaS", "Sole designer"], tint: "#E9E4DA" },
-  { title: "BSRM Dealer Management", desc: "Dealer onboarding, payment tracking & operations workflows", year: "2025", tags: ["BSRM", "B2B", "UX/UI"], tint: "#EFE3D9" },
+export const allProjects: Project[] = [
+  { title: "ActionAid ERP Suite", desc: "ERP, case management, payroll & procurement with multi-role approval flows", year: "2025", tags: ["ActionAid Bangladesh", "ERP", "UX/UI"], tint: "#F7F1F1", categories: ["Enterprise", "Mobile"], featured: true, href: "/work/actionaid-erp", image: "/projects/actionaid/app-mockup.webp", imageAlt: "ActionAid ERP mobile app — splash, log in, Day In and Day Out screens" },
+  { title: "Power Genie — Field Ops", desc: "Ride-hailing-style field operations for 18,000+ telecom towers. Vendor payments: 60 days → 2 days.", year: "2025", tags: ["Edotco", "IoT · Field ops", "UX/UI"], tint: "#E2E0EE", categories: ["Enterprise", "Mobile"], featured: true },
+  { title: "HRx, DigiGO & attendX", desc: "End-to-end UX/UI for HR SaaS — attendance, leave, shifts, payroll", year: "2025", tags: ["UpscaleBD", "HR SaaS", "Sole designer"], tint: "#E9E4DA", categories: ["HR SaaS", "Mobile"], featured: true },
+  { title: "BSRM Dealer Management", desc: "Dealer onboarding, payment tracking & operations workflows", year: "2025", tags: ["BSRM", "B2B", "UX/UI"], tint: "#EFE3D9", categories: ["B2B", "Enterprise"], featured: true },
+  { title: "Shomriddhi LMS", desc: "Learning platform with separate B2B, B2C and admin experiences", year: "2025", tags: ["UpscaleBD", "EdTech", "UX/UI"], tint: "#E3EEE5", categories: ["B2B"] },
+  { title: "Sheba Platform HR & Ops tools", desc: "Pulse ticketing, Bondhu income platform, workforce scheduling and vendor management", year: "2025", tags: ["Sheba Platform", "Internal tools", "UX/UI"], tint: "#E8EDFF", categories: ["HR SaaS", "Enterprise"] },
+  { title: "ERP & workflow screens", desc: "ERP and workflow-management screens, responsive dashboards and mobile views", year: "2024", tags: ["MAAC", "ERP", "UX audit"], tint: "#EEF3E2", categories: ["Enterprise"] },
+  { title: "CMS & admin platforms", desc: "Content, media, forms, events, donors and e-commerce admin for a US company", year: "2023—24", tags: ["KLwebco", "CMS", "Dashboards"], tint: "#F3EDE4", categories: ["CMS"] },
+  { title: "Zahraan — Prayer app", desc: "Location-based prayer times, Quran with audio, mosque finder and expense tracking", year: "2025", tags: ["Personal project", "Mobile", "UI"], tint: "#E6F0F0", categories: ["Mobile", "Personal"] },
 ];
+
+export const projects: Project[] = allProjects.filter((p) => p.featured);
+
+export const categories: ("All" | Category)[] = ["All", "Enterprise", "HR SaaS", "Mobile", "B2B", "CMS", "Personal"];
 
 export const workplaces = [
   { name: "UpscaleBD Ltd.", meta: "UX DESIGNER · 2025—NOW", body: "Sole product designer for SaaS & enterprise products across NGO, telecom, manufacturing and HR." },
