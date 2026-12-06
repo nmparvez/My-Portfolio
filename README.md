@@ -25,6 +25,12 @@ Change it there; no need to touch the components.
 - Tool logos are in `public/logos/` (from the Figma "Logos" frame) — add a file and an entry in `tools` to show more
 - Dribbble / Behance links in `profile.socials`
 
+## Case studies
+
+- `/work/actionaid-erp` — content in `src/data/case-actionaid.ts`, interactive parts in `src/components/case/`
+  (Before/After switch, live check-in demo, dashboard tabs, decisions accordion, scroll progress bar).
+- Link a project card to its page with `href` in `projects` (`src/data/site.ts`).
+
 ## Design system
 
 Live docs at **`/design-system`** (colors, type scale, spacing, radius, shadow, components, rules).
