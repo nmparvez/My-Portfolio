@@ -65,11 +65,13 @@ export function SectionHead({
   title,
   sub,
   className = "",
+  accentClassName,
 }: {
   label: string;
   title: string;
   sub?: string;
   className?: string;
+  accentClassName?: string;
 }) {
   return (
     <div className={`flex flex-col gap-4 ${className}`}>
@@ -79,6 +81,7 @@ export function SectionHead({
         text={title}
         effect="mask"
         stagger={0.06}
+        {...(accentClassName ? { accentClassName } : {})}
         className="max-w-[900px] text-[40px] sm:text-h2 font-medium"
       />
       {sub && <p className="max-w-[620px] text-lead text-muted">{sub}</p>}

@@ -7,7 +7,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 type Tab = { key: string; label: string; image: string; title: string; body: string };
 
 /** Tabbed gallery of the admin dashboard — one screen, one decision at a time. */
-export default function DashboardTabs({ tabs }: { tabs: Tab[] }) {
+export default function DashboardTabs({ tabs, altPrefix = "ActionAid ERP dashboard", accent }: { tabs: Tab[]; altPrefix?: string; accent?: string }) {
   const [active, setActive] = useState(0);
   const reduced = useReducedMotion();
   const t = tabs[active];
@@ -30,7 +30,7 @@ export default function DashboardTabs({ tabs }: { tabs: Tab[] }) {
             className={`relative shrink-0 rounded-full px-4 py-2 text-button transition-colors duration-300 ${i === active ? "text-white" : "text-muted hover:text-ink"}`}
           >
             {i === active && (
-              <motion.span layoutId="dash-pill" className="absolute inset-0 rounded-full bg-ink" transition={{ type: "spring", stiffness: 400, damping: 32 }} />
+              <motion.span layoutId="dash-pill" className="absolute inset-0 rounded-full bg-ink" style={accent ? { backgroundColor: accent } : undefined} transition={{ type: "spring", stiffness: 400, damping: 32 }} />
             )}
             <span className="relative">{tab.label}</span>
           </button>
@@ -48,7 +48,7 @@ export default function DashboardTabs({ tabs }: { tabs: Tab[] }) {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.45 }}
             >
-              <Image src={t.image} alt={`ActionAid ERP dashboard — ${t.label}`} fill sizes="(min-width: 1024px) 800px, 100vw" className="object-cover" />
+              <Image src={t.image} alt={`${altPrefix} — ${t.label}`} fill sizes="(min-width: 1024px) 800px, 100vw" className="object-cover" />
             </motion.div>
           </AnimatePresence>
         </div>
@@ -61,7 +61,7 @@ export default function DashboardTabs({ tabs }: { tabs: Tab[] }) {
             transition={{ duration: 0.3 }}
             className="flex flex-col gap-3"
           >
-            <span className="font-mono text-caption text-accent">{String(active + 1).padStart(2, "0")} / {String(tabs.length).padStart(2, "0")}</span>
+            <span className="font-mono text-caption text-accent" style={accent ? { color: accent } : undefined}>{String(active + 1).padStart(2, "0")} / {String(tabs.length).padStart(2, "0")}</span>
             <h3 className="font-serif text-serif">{t.title}</h3>
             <p className="text-body text-muted">{t.body}</p>
           </motion.div>

@@ -33,6 +33,7 @@ Change it there; no need to touch the components.
 ## Case studies
 
 - `/work/actionaid-erp` — content in `src/data/case-actionaid.ts`, interactive parts in `src/components/case/`
+- `/work/actionaid-payroll` — content in `src/data/case-payroll.ts` (persona switcher, affinity board, payroll pipeline, allocation slider, draggable IA map)
   (Before/After switch, live check-in demo, dashboard tabs, decisions accordion, scroll progress bar).
 - Link a project card to its page with `href` in `projects` (`src/data/site.ts`).
 

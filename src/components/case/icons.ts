@@ -1,12 +1,14 @@
 import {
-  AlarmClockCheck, BellRing, Blocks, Calculator, CalendarCheck, ChartPie, ClipboardCheck, ClipboardX,
-  FileSearch, Hourglass, Layers, MailQuestionMark, MapPinned, MapPinOff, MousePointerClick, Network,
-  PhoneCall, Workflow, type LucideIcon,
+  Accessibility, AlarmClockCheck, Banknote, BellRing, Blocks, Building2, Calculator, CalendarCheck, ChartPie,
+  ClipboardCheck, ClipboardX, Copy, EyeOff, FileChartColumn, FileSearch, GitFork, History, Hourglass, Keyboard,
+  Layers, Lock, MailQuestionMark, MapPinned, MapPinOff, MousePointerClick, Network, PhoneCall, ScanSearch,
+  Sheet, ShieldCheck, Shuffle, Sparkles, Stamp, Table, Target, Users, Workflow, type LucideIcon,
 } from "lucide-react";
 
 /** Icon names used in case-study data → Lucide components. Data stays plain strings. */
 export const caseIcons: Record<string, LucideIcon> = {
-  AlarmClockCheck, BellRing, Blocks, Calculator, CalendarCheck, ChartPie, ClipboardCheck, ClipboardX,
-  FileSearch, Hourglass, Layers, MailQuestionMark, MapPinned, MapPinOff, MousePointerClick, Network,
-  PhoneCall, Workflow,
+  Accessibility, AlarmClockCheck, Banknote, BellRing, Blocks, Building2, Calculator, CalendarCheck, ChartPie,
+  ClipboardCheck, ClipboardX, Copy, EyeOff, FileChartColumn, FileSearch, GitFork, History, Hourglass, Keyboard,
+  Layers, Lock, MailQuestionMark, MapPinned, MapPinOff, MousePointerClick, Network, PhoneCall, ScanSearch,
+  Sheet, ShieldCheck, Shuffle, Sparkles, Stamp, Table, Target, Users, Workflow,
 };
