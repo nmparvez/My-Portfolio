@@ -11,6 +11,7 @@ import BeforeAfter from "@/components/case/BeforeAfter";
 import CheckInDemo from "@/components/case/CheckInDemo";
 import DashboardTabs from "@/components/case/DashboardTabs";
 import Decisions from "@/components/case/Decisions";
+import { caseIcons } from "@/components/case/icons";
 
 export const metadata: Metadata = {
   title: "ActionAid ERP — Attendance & Leave · Case study · Nadim Mahmud Parvez",
@@ -131,14 +132,22 @@ export default function ActionAidCaseStudy() {
           {/* Process */}
           <section className={`${SECTION} flex flex-col gap-12`}>
             <SectionHead label="[03] PROCESS" title="From phone calls to *flows*." />
-            <Stagger className="relative grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3" stagger={0.08}>
-              {process.map((p, i) => (
-                <StaggerItem key={p.step} effect="fade-up" className="flex-col gap-3">
-                  <span className="flex size-11 items-center justify-center rounded-full border border-line bg-surface font-mono text-label">{String(i + 1).padStart(2, "0")}</span>
-                  <span className="text-h3 font-medium">{p.step}</span>
-                  <span className="text-body-sm text-muted">{p.body}</span>
-                </StaggerItem>
-              ))}
+            <Stagger className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" stagger={0.08}>
+              {process.map((p, i) => {
+                const Icon = caseIcons[p.icon];
+                return (
+                  <StaggerItem key={p.step} effect="fade-up" className="group h-full flex-col gap-4 rounded-xl border border-line bg-surface p-7 transition-transform duration-500 ease-out-expo hover:-translate-y-1.5">
+                    <span className="flex items-start justify-between">
+                      <span aria-hidden className="flex size-14 items-center justify-center rounded-lg bg-accent-subtle text-accent transition-transform duration-500 ease-out-expo group-hover:-rotate-6 group-hover:scale-110">
+                        {Icon && <Icon size={26} strokeWidth={1.75} />}
+                      </span>
+                      <span className="font-mono text-label text-muted">{String(i + 1).padStart(2, "0")}</span>
+                    </span>
+                    <span className="text-h3 font-medium">{p.step}</span>
+                    <span className="text-body-sm text-muted">{p.body}</span>
+                  </StaggerItem>
+                );
+              })}
             </Stagger>
           </section>
 

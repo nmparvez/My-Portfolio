@@ -23,12 +23,12 @@ export const scope = [
 ];
 
 export const beforeAfter = [
-  { area: "Attendance", before: "No digital record of check-in or check-out.", after: "Every check-in stored with time, location and a photo." },
-  { area: "Duty location", before: "Nobody knew which employee was at which office.", after: "Employees assigned to offices by date; check-in only works inside the area." },
-  { area: "Leave", before: "Employees phoned or messaged their line manager.", after: "Applied in the app, approved by the manager in one tap, with history." },
-  { area: "Leave balance", before: "HR calculated balances by hand.", after: "Every employee sees their own balance per leave type." },
-  { area: "Late arrivals", before: "Found out days later, if at all.", after: "Flagged on the spot, with the reason captured at check-in." },
-  { area: "Announcements", before: "Shared by email or word of mouth.", after: "Typed announcements pushed to every employee's phone." },
+  { area: "Attendance", iconBefore: "ClipboardX", iconAfter: "ClipboardCheck", before: "No digital record of check-in or check-out.", after: "Every check-in stored with time, location and a photo." },
+  { area: "Duty location", iconBefore: "MapPinOff", iconAfter: "MapPinned", before: "Nobody knew which employee was at which office.", after: "Employees assigned to offices by date; check-in only works inside the area." },
+  { area: "Leave", iconBefore: "PhoneCall", iconAfter: "CalendarCheck", before: "Employees phoned or messaged their line manager.", after: "Applied in the app, approved by the manager in one tap, with history." },
+  { area: "Leave balance", iconBefore: "Calculator", iconAfter: "ChartPie", before: "HR calculated balances by hand.", after: "Every employee sees their own balance per leave type." },
+  { area: "Late arrivals", iconBefore: "Hourglass", iconAfter: "AlarmClockCheck", before: "Found out days later, if at all.", after: "Flagged on the spot, with the reason captured at check-in." },
+  { area: "Announcements", iconBefore: "MailQuestionMark", iconAfter: "BellRing", before: "Shared by email or word of mouth.", after: "Typed announcements pushed to every employee's phone." },
 ];
 
 export const users = [
@@ -63,12 +63,12 @@ export const principles = [
 ];
 
 export const process = [
-  { step: "Requirements", body: "Mapped how attendance, leave and office assignment really worked with HR and operations." },
-  { step: "Rules & flows", body: "Defined check-in rules (area, on time vs late) and the leave approval chain." },
-  { step: "Information architecture", body: "App: Home · Calendar · Modules · Profile. Dashboard: 7 sections." },
-  { step: "Every state", body: "Designed the blocked, late, pending, approved and rejected paths — not just the happy one." },
-  { step: "Design system", body: "One Figma library shared by the app and the dashboard." },
-  { step: "Prototype & handoff", body: "Clickable flows for client review, then specs and design QA." },
+  { step: "Requirements", icon: "FileSearch", body: "Mapped how attendance, leave and office assignment really worked with HR and operations." },
+  { step: "Rules & flows", icon: "Workflow", body: "Defined check-in rules (area, on time vs late) and the leave approval chain." },
+  { step: "Information architecture", icon: "Network", body: "App: Home · Calendar · Modules · Profile. Dashboard: 7 sections." },
+  { step: "Every state", icon: "Layers", body: "Designed the blocked, late, pending, approved and rejected paths — not just the happy one." },
+  { step: "Design system", icon: "Blocks", body: "One Figma library shared by the app and the dashboard." },
+  { step: "Prototype & handoff", icon: "MousePointerClick", body: "Clickable flows for client review, then specs and design QA." },
 ];
 
 export const appDecisions = [
