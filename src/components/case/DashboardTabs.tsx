@@ -7,7 +7,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 type Tab = { key: string; label: string; image: string; title: string; body: string };
 
 /** Tabbed gallery of the admin dashboard — one screen, one decision at a time. */
-export default function DashboardTabs({ tabs, altPrefix = "ActionAid ERP dashboard", accent }: { tabs: Tab[]; altPrefix?: string; accent?: string }) {
+export default function DashboardTabs({ tabs, altPrefix = "ActionAid ERP dashboard", accent, imageClassName = "object-cover" }: { tabs: Tab[]; altPrefix?: string; accent?: string; imageClassName?: string }) {
   const [active, setActive] = useState(0);
   const reduced = useReducedMotion();
   const t = tabs[active];
@@ -48,7 +48,7 @@ export default function DashboardTabs({ tabs, altPrefix = "ActionAid ERP dashboa
               exit={{ opacity: 0 }}
               transition={{ duration: 0.45 }}
             >
-              <Image src={t.image} alt={`${altPrefix} — ${t.label}`} fill sizes="(min-width: 1024px) 800px, 100vw" className="object-cover" />
+              <Image src={t.image} alt={`${altPrefix} — ${t.label}`} fill sizes="(min-width: 1024px) 800px, 100vw" className={imageClassName} />
             </motion.div>
           </AnimatePresence>
         </div>
