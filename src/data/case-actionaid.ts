@@ -2,7 +2,7 @@
 
 export const meta = {
   slug: "actionaid-erp",
-  tag: "CASE STUDY · ENTERPRISE · MOBILE + WEB",
+  tag: "CASE STUDY · ATTENDX · MOBILE + WEB",
   title: "Making attendance *trustworthy* for ActionAid.",
   intro:
     "ActionAid Bangladesh had no record of who was working, where, or on leave. I designed an Android app for every employee and a web dashboard for HR that turned phone calls and guesswork into one tracked system.",

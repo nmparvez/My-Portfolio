@@ -14,7 +14,7 @@ import Decisions from "@/components/case/Decisions";
 import { caseIcons } from "@/components/case/icons";
 
 export const metadata: Metadata = {
-  title: "ActionAid ERP — Attendance & Leave · Case study · Nadim Mahmud Parvez",
+  title: "attendX for ActionAid — Attendance & Leave · Case study · Nadim Mahmud Parvez",
   description: meta.intro,
 };
 
