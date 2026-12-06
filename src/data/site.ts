@@ -6,7 +6,7 @@ export const profile = {
   logo: "nadim.",
   role: "Product Designer",
   // Rotates in the hero pill (first one is shown first and used for screen readers)
-  roles: ["Product Designer", "UX Designer", "UI Designer", "Workflow Designer", "Interaction Designer"],
+  roles: ["Product Designer", "UX Designer", "UI Designer", "UX Researcher", "Workflow Designer", "Interaction Designer"],
   tag: "PRODUCT DESIGNER (UX/UI) — SAAS, HRMS & ERP",
   status: "Open to work · Remote / Hybrid",
   email: "hello.nadim.uiux@gmail.com",
