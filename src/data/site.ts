@@ -64,11 +64,14 @@ export type Project = {
   tags: string[];
   tint: string;
   href?: string;
+  /** Card thumbnail (in /public). Falls back to the screen mock when absent. */
+  image?: string;
+  imageAlt?: string;
 };
 
 export const projects: Project[] = [
   { title: "Power Genie — Field Ops", desc: "Ride-hailing-style field operations for 18,000+ telecom towers. Vendor payments: 60 days → 2 days.", year: "2025", tags: ["Edotco", "IoT · Field ops", "UX/UI"], tint: "#E2E0EE" },
-  { title: "ActionAid ERP Suite", desc: "ERP, case management, payroll & procurement with multi-role approval flows", year: "2025", tags: ["ActionAid Bangladesh", "ERP", "UX/UI"], tint: "#DCE5E0" },
+  { title: "ActionAid ERP Suite", desc: "ERP, case management, payroll & procurement with multi-role approval flows", year: "2025", tags: ["ActionAid Bangladesh", "ERP", "UX/UI"], tint: "#F7F1F1", image: "/projects/actionaid/app-mockup.webp", imageAlt: "ActionAid ERP mobile app — splash, log in, Day In and Day Out screens" },
   { title: "HRx, DigiGO & attendX", desc: "End-to-end UX/UI for HR SaaS — attendance, leave, shifts, payroll", year: "2025", tags: ["UpscaleBD", "HR SaaS", "Sole designer"], tint: "#E9E4DA" },
   { title: "BSRM Dealer Management", desc: "Dealer onboarding, payment tracking & operations workflows", year: "2025", tags: ["BSRM", "B2B", "UX/UI"], tint: "#EFE3D9" },
 ];

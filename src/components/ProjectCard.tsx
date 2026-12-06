@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Project } from "@/data/site";
 
 /** Editorial project card — Figma component "Project Card / Editorial". */
@@ -8,16 +9,28 @@ export default function ProjectCard({ project }: { project: Project }) {
         className="relative aspect-[560/400] overflow-hidden rounded-lg transition-transform duration-700 ease-out-expo group-hover:scale-[0.985]"
         style={{ backgroundColor: project.tint }}
       >
-        {/* Screen mock — replace with a real project image */}
-        <div className="absolute inset-x-[10.7%] top-[17.5%] h-[72.5%] rounded-md bg-surface shadow-card transition-transform duration-700 ease-out-expo group-hover:-translate-y-2 group-hover:scale-[1.03]">
-          <div className="absolute left-[5.5%] top-[8%] h-[3.5%] w-[27%] rounded bg-ink" />
-          <div className="absolute left-[5.5%] top-[17%] h-[2.8%] w-[45%] rounded bg-line" />
-          <div className="absolute left-[5.5%] top-[29%] h-[31%] w-[41%] rounded bg-[#F2F2EE]" />
-          <div className="absolute left-[49%] top-[29%] h-[31%] w-[45.5%] rounded bg-[#F2F2EE]" />
-          <div className="absolute left-[5.5%] top-[65.5%] h-[3.5%] w-[89%] rounded bg-[#E6E6E1]" />
-          <div className="absolute left-[5.5%] top-[73%] h-[3.5%] w-[68%] rounded bg-[#E6E6E1]" />
-          <div className="absolute left-[5.5%] top-[80.5%] h-[3.5%] w-[77%] rounded bg-[#E6E6E1]" />
-        </div>
+        {project.image ? (
+          <Image
+            src={project.image}
+            alt={project.imageAlt ?? `${project.title} screens`}
+            fill
+            sizes="(min-width: 768px) 560px, 100vw"
+            className="object-cover transition-transform duration-700 ease-out-expo group-hover:scale-[1.04]"
+          />
+        ) : (
+          <>
+          {/* Screen mock — replace with a real project image */}
+          <div className="absolute inset-x-[10.7%] top-[17.5%] h-[72.5%] rounded-md bg-surface shadow-card transition-transform duration-700 ease-out-expo group-hover:-translate-y-2 group-hover:scale-[1.03]">
+            <div className="absolute left-[5.5%] top-[8%] h-[3.5%] w-[27%] rounded bg-ink" />
+            <div className="absolute left-[5.5%] top-[17%] h-[2.8%] w-[45%] rounded bg-line" />
+            <div className="absolute left-[5.5%] top-[29%] h-[31%] w-[41%] rounded bg-[#F2F2EE]" />
+            <div className="absolute left-[49%] top-[29%] h-[31%] w-[45.5%] rounded bg-[#F2F2EE]" />
+            <div className="absolute left-[5.5%] top-[65.5%] h-[3.5%] w-[89%] rounded bg-[#E6E6E1]" />
+            <div className="absolute left-[5.5%] top-[73%] h-[3.5%] w-[68%] rounded bg-[#E6E6E1]" />
+            <div className="absolute left-[5.5%] top-[80.5%] h-[3.5%] w-[77%] rounded bg-[#E6E6E1]" />
+          </div>
+          </>
+        )}
         <span className="absolute right-5 top-5 flex size-11 items-center justify-center rounded-full bg-ink text-white opacity-0 transition-all duration-500 group-hover:rotate-45 group-hover:opacity-100" aria-hidden>
           ↑
         </span>

@@ -21,7 +21,7 @@ Change it there; no need to touch the components.
 
 - `public/Nadim_Mahmud_Parvez_CV.pdf` — the "Download CV" buttons link here
 
-- Real project images in place of the screen mocks (`ProjectCard`)
+- Real project images: set `image` on a project in `src/data/site.ts` (ActionAid done; files in `public/projects/`)
 - Tool logos are in `public/logos/` (from the Figma "Logos" frame) — add a file and an entry in `tools` to show more
 - Dribbble / Behance links in `profile.socials`
 
