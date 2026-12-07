@@ -65,7 +65,7 @@ export default function PayrollCaseStudy() {
                 ))}
               </dl>
             </Reveal>
-            <Reveal delay={0.9} y={40} className="group relative aspect-[2328/1365] overflow-hidden rounded-xl bg-[#E9ECE9]">
+            <Reveal delay={0.9} y={40} className="group relative aspect-[2328/1190] overflow-hidden rounded-xl bg-[#E9ECE9]">
               <Image src={meta.cover} alt="ActionAid Payroll Management System — dashboard on a laptop" fill priority sizes="(min-width: 1024px) 1150px, 100vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.03]" />
             </Reveal>
           </section>
