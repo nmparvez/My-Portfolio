@@ -108,7 +108,7 @@ function Hero() {
         />
         <Reveal delay={1.1} className="flex flex-wrap gap-3">
           <Button href="#work">View selected work</Button>
-          <Button href={profile.cv} variant="secondary" external>Download CV</Button>
+          <Button href={profile.cv} variant="secondary" download="Nadim_Mahmud_Parvez_CV.pdf">Download CV</Button>
         </Reveal>
       </div>
     </section>
@@ -162,7 +162,7 @@ function About() {
           ))}
         </dl>
         <div className="flex flex-wrap gap-3">
-          <Button href={profile.cv} external>Download CV</Button>
+          <Button href={profile.cv} download="Nadim_Mahmud_Parvez_CV.pdf">Download CV</Button>
           <Button href={profile.linkedin} variant="secondary" external>LinkedIn</Button>
         </div>
       </div>

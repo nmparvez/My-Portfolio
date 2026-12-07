@@ -6,11 +6,14 @@ export function Button({
   children,
   variant = "primary",
   external,
+  download,
 }: {
   href: string;
   children: ReactNode;
   variant?: "primary" | "secondary";
   external?: boolean;
+  /** Set to a filename to make the link download the file instead of opening it. */
+  download?: string;
 }) {
   const base =
     "group inline-flex items-center gap-2 rounded-full px-[22px] py-[14px] text-body-sm font-medium transition-all duration-300 active:scale-[0.97]";
@@ -23,9 +26,10 @@ export function Button({
       href={href}
       className={`${base} ${styles}`}
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+      {...(download ? { download } : {})}
     >
       {children}
-      <span className="transition-transform duration-300 group-hover:translate-x-1" aria-hidden>
+      <span className={`transition-transform duration-300 ${download ? "rotate-90 group-hover:translate-y-0.5" : "group-hover:translate-x-1"}`} aria-hidden>
         →
       </span>
     </a>
