@@ -55,8 +55,18 @@ export const handover = [
   { step: "01", title: "Learn the MVP", body: "Rakib vai walked me through the app, the HR panel and his components. I redrew small screens in his style until my work was hard to tell from his." },
   { step: "02", title: "Own the gaps", body: "I took the work around the edges first: design QA against the real app, App Store screenshots and icons, edge-case states." },
   { step: "03", title: "Own whole modules", body: "Then full modules from scratch: KPI, recruitment, payroll, expense 2.0, the approval matrix and the management dashboard." },
-  { step: "04", title: "Own the product", body: "By the end of 2025 new requests came to me first. Rakib vai reviewed instead of designed." },
+  { step: "04", title: "Own the product", body: "By the end of 2025 new requests came to me first, with Rakib vai still there for advice and review." },
 ];
+
+export const mentor = {
+  quote: "Working next to Rakib vai taught me things I would never have learned designing alone.",
+  body: "Rakib vai was my senior designer on DigiGO. From the day I joined I worked with his advice and direction, and on harder problems I often took ideas and solutions from him and built on them. Much of how I approach enterprise products today comes from those reviews and conversations.",
+  ways: [
+    { label: "ADVICE", body: "Reviews of my screens before they went to developers." },
+    { label: "DIRECTION", body: "Which module to take next, and where the product was heading." },
+    { label: "IDEAS & SOLUTIONS", body: "On the hardest flows, his starting idea that I then designed out in full." },
+  ],
+};
 
 export const challenges = [
   {

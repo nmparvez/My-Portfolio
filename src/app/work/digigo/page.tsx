@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { attendanceModes, challenges, expenseModes, handover, kpiChain, learned, meta, modules, qaPins, scale, screens } from "@/data/case-digigo";
+import { attendanceModes, challenges, expenseModes, handover, kpiChain, learned, mentor, meta, modules, qaPins, scale, screens } from "@/data/case-digigo";
 import { profile } from "@/data/site";
 import { AnimatedText, Counter, Reveal } from "@/components/motion";
 import { Button, SectionHead, SectionLabel } from "@/components/ui";
@@ -93,9 +93,34 @@ export default function DigiGOCaseStudy() {
             </div>
           </section>
 
+          {/* Mentor */}
+          <section className={`${SECTION} flex flex-col gap-12`}>
+            <SectionHead accentClassName={ACCENT} label="[03] WORKING WITH RAKIB VAI" title="Learning from a *senior*, not alone." />
+            <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr]">
+              <Reveal className="flex flex-col justify-between gap-8 rounded-xl p-8 text-white sm:p-10" style={{ backgroundColor: NAVY }}>
+                <span className="font-serif text-[80px] leading-[0.6]" style={{ color: ORANGE }} aria-hidden>&ldquo;</span>
+                <p className="font-serif text-[30px] leading-[1.15] sm:text-serif">{mentor.quote}</p>
+                <p className="text-body text-white/70">{mentor.body}</p>
+              </Reveal>
+              <div className="flex flex-col gap-4">
+                {mentor.ways.map((w, i) => (
+                  <Reveal key={w.label} delay={i * 0.08}>
+                    <article className="group flex items-start gap-4 rounded-xl border border-line bg-surface p-6 transition-all duration-500 ease-out-expo hover:-translate-y-1 hover:border-[#F15A29]">
+                      <span className="flex size-10 shrink-0 items-center justify-center rounded-full font-mono text-label text-white transition-transform duration-500 group-hover:rotate-[360deg]" style={{ backgroundColor: ORANGE }}>0{i + 1}</span>
+                      <div className="flex flex-col gap-1">
+                        <span className="font-mono text-caption text-muted">{w.label}</span>
+                        <p className="text-h4 font-medium">{w.body}</p>
+                      </div>
+                    </article>
+                  </Reveal>
+                ))}
+              </div>
+            </div>
+          </section>
+
           {/* Challenges */}
           <section className={`${SECTION} flex flex-col gap-12`}>
-            <SectionHead accentClassName={ACCENT} label="[03] PROBLEMS I FACED" title="Six hard parts, and how I *solved* them." sub="Hover or tap a card to flip from the problem to my fix." />
+            <SectionHead accentClassName={ACCENT} label="[04] PROBLEMS I FACED" title="Six hard parts, and how I *solved* them." sub="Hover or tap a card to flip from the problem to my fix." />
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {challenges.map((c, i) => {
                 const Icon = caseIcons[c.icon];
@@ -126,19 +151,19 @@ export default function DigiGOCaseStudy() {
 
           {/* QA */}
           <section className={`${SECTION} flex flex-col gap-12 bg-surface`}>
-            <SectionHead accentClassName={ACCENT} label="[04] DESIGN QA" title="A design isn't done until the app *matches* it." sub="One of the first things I took over. I compared every flow against the real Android build and boxed each mismatch for the developers." />
+            <SectionHead accentClassName={ACCENT} label="[05] DESIGN QA" title="A design isn't done until the app *matches* it." sub="One of the first things I took over. I compared every flow against the real Android build and boxed each mismatch for the developers." />
             <QaSpotter design="/projects/digigo/qa-design.webp" production="/projects/digigo/qa-production.webp" pins={qaPins} />
           </section>
 
           {/* KPI */}
           <section className={`${SECTION} flex flex-col gap-12`}>
-            <SectionHead accentClassName={ACCENT} label="[05] KPI & APPRAISAL" title="Three owners, six hand-offs, *one* rating." sub="The most complex module I designed. Admin owns the company KPI, the line manager the cultural KPI, the employee their own. I mapped the chain before drawing a single screen. Pass it on." />
+            <SectionHead accentClassName={ACCENT} label="[06] KPI & APPRAISAL" title="Three owners, six hand-offs, *one* rating." sub="The most complex module I designed. Admin owns the company KPI, the line manager the cultural KPI, the employee their own. I mapped the chain before drawing a single screen. Pass it on." />
             <KpiChain steps={kpiChain} />
           </section>
 
           {/* Attendance + expense */}
           <section className={`${SECTION} flex flex-col gap-12`}>
-            <SectionHead accentClassName={ACCENT} label="[06] RULES, NOT SCREENS" title="Many rules, *one* question at a time." sub="Attendance and expenses both carried a lot of policy. The fix was the same: ask what kind of case this is first, then show only what that case needs." />
+            <SectionHead accentClassName={ACCENT} label="[07] RULES, NOT SCREENS" title="Many rules, *one* question at a time." sub="Attendance and expenses both carried a lot of policy. The fix was the same: ask what kind of case this is first, then show only what that case needs." />
             <div className="grid gap-6 lg:grid-cols-2">
               <Reveal><AttendancePicker modes={attendanceModes} /></Reveal>
               <Reveal delay={0.08}><ExpensePicker modes={expenseModes} /></Reveal>
@@ -147,13 +172,13 @@ export default function DigiGOCaseStudy() {
 
           {/* Before / after dashboard */}
           <section className={`${SECTION} flex flex-col gap-12`}>
-            <SectionHead accentClassName={ACCENT} label="[07] SCREENS" title="From the MVP to a *calmer* panel." sub="Compare Rakib vai's MVP dashboard with the refresh, then click through the modules I added." />
+            <SectionHead accentClassName={ACCENT} label="[08] SCREENS" title="From the MVP to a *calmer* panel." sub="Compare Rakib vai's MVP dashboard with the refresh, then click through the modules I added." />
             <DashboardTabs tabs={screens} altPrefix="DigiGO" accent={ORANGE} imageClassName="object-cover object-top" />
           </section>
 
           {/* Learned */}
           <section className={`${SECTION} flex flex-col gap-12`}>
-            <SectionHead accentClassName={ACCENT} label="[08] WHAT I LEARNED" title="Inheriting a product is a *skill*." />
+            <SectionHead accentClassName={ACCENT} label="[09] WHAT I LEARNED" title="Inheriting a product is a *skill*." />
             <Reveal className="flex flex-col gap-2 rounded-xl p-7 text-white sm:p-9" style={{ backgroundColor: NAVY }}>
               {learned.map((n, i) => (
                 <div key={n} className={`flex items-start gap-4 py-4 ${i ? "border-t border-white/15" : ""}`}>
@@ -161,7 +186,7 @@ export default function DigiGOCaseStudy() {
                   <span className="text-h4 font-medium">{n}</span>
                 </div>
               ))}
-              <p className="pt-4 text-body-sm text-white/60">Thanks to Rakib vai for a strong MVP and a patient handover.</p>
+              <p className="pt-4 text-body-sm text-white/60">Thanks to Rakib vai for a strong MVP, a patient handover and everything I learned working beside him.</p>
             </Reveal>
           </section>
 
