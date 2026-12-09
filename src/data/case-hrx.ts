@@ -16,6 +16,7 @@ export const meta = {
     { label: "MY ROLE", value: "Redesign, sole designer" },
     { label: "STATUS", value: "Redesign in progress" },
   ],
+  cover: `${IMG}/cover.webp`,
   before: `${IMG}/old-dashboard.webp`,
   after: `${IMG}/v2-light.webp`,
 };
