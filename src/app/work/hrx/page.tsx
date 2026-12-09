@@ -147,8 +147,8 @@ export default function HrxCaseStudy() {
 
           {/* Theme */}
           <section className={`${SECTION} flex flex-col gap-12`}>
-            <SectionHead accentClassName={ACCENT} label="[07] LIGHT & DARK" title="Light for the workday, dark when you *want* it." sub="The old dashboard was dark only. V2 is light by default and has a dark twin built from the same colour roles. Flip it." />
-            <ThemeToggle light={meta.after} dark="/projects/hrx/v2-dark.webp" />
+            <SectionHead accentClassName={ACCENT} label="[07] LIGHT & DARK" title="Light for the workday, dark when you *want* it." sub="The old dashboard was dark only. V2 is light by default and has a dark twin built from the same colour roles. Spotlight one." />
+            <ThemeToggle image="/projects/hrx/themes.webp" />
           </section>
 
           {/* Screens */}
