@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { colors, decisions, meta, newNav, next, oldNav, problems, screens, spacing, system, typeAfter, typeBefore } from "@/data/case-hrx";
 import { profile } from "@/data/site";
 import { AnimatedText, Reveal } from "@/components/motion";
@@ -55,20 +54,15 @@ export default function HrxCaseStudy() {
                 ))}
               </dl>
             </Reveal>
-            <Reveal delay={0.9} y={40} className="group relative aspect-[1612/1166] overflow-hidden rounded-xl bg-[#D9D9D9]">
-              <Image src={meta.cover} alt="HRX dashboard split in two: the redesigned light version on the left, the old dark version on the right" fill priority sizes="(min-width: 1024px) 1150px, 100vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.03]" />
-              <span className="absolute bottom-4 left-4 rounded-full bg-[#1B71AE] px-3 py-1 font-mono text-micro text-white">AFTER</span>
-              <span className="absolute bottom-4 right-4 rounded-full bg-black/70 px-3 py-1 font-mono text-micro text-white">BEFORE</span>
+            <Reveal delay={0.9} y={40} className="flex flex-col gap-3">
+              <CompareSlider before={meta.heroBefore} after={meta.heroAfter} ratio="1612/1166" beforeAlt="The old HRX dashboard: dark navy, three navigation bars" afterAlt="The redesigned HRX dashboard: light, one sidebar" />
+              <span className="font-mono text-caption text-muted">DRAG THE HANDLE · BEFORE ← → AFTER</span>
             </Reveal>
           </section>
 
           {/* Problems */}
           <section className={`${SECTION} flex flex-col gap-12`}>
             <SectionHead accentClassName={ACCENT} label="[01] WHAT I INHERITED" title="Six problems, none of them *content*." sub="The dashboard had every feature HR needed. The trouble was underneath: how it was organised, typed, spaced and coloured." />
-            <Reveal className="flex flex-col gap-3">
-              <CompareSlider before={meta.before} after={meta.after} beforeAlt="The old HRX dashboard: dark navy, three navigation bars" afterAlt="The redesigned HRX dashboard: light, one sidebar" />
-              <span className="font-mono text-caption text-muted">DRAG THE HANDLE · BEFORE ← → AFTER</span>
-            </Reveal>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {problems.map((p, i) => {
                 const Icon = caseIcons[p.icon];

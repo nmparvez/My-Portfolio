@@ -21,7 +21,7 @@ export default function CompareSlider({ before, after, beforeAlt, afterAlt, rati
   return (
     <div
       ref={box}
-      className="relative select-none overflow-hidden rounded-xl border border-line bg-[#0F172A] shadow-card"
+      className="relative select-none overflow-hidden rounded-xl border border-line bg-[#D9D9D9] shadow-card"
       style={{ aspectRatio: ratio, touchAction: "pan-y" }}
       onPointerDown={(e) => { (e.target as HTMLElement).setPointerCapture?.(e.pointerId); move(e.clientX); }}
       onPointerMove={(e) => { if (e.buttons === 1) move(e.clientX); }}

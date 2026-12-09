@@ -17,6 +17,8 @@ export const meta = {
     { label: "STATUS", value: "Redesign in progress" },
   ],
   cover: `${IMG}/cover.webp`,
+  heroBefore: `${IMG}/hero-before.webp`,
+  heroAfter: `${IMG}/hero-after.webp`,
   before: `${IMG}/old-dashboard.webp`,
   after: `${IMG}/v2-light.webp`,
 };
