@@ -91,7 +91,7 @@ export default function HrxCaseStudy() {
           {/* Hierarchy */}
           <section className={`${SECTION} flex flex-col gap-12`}>
             <SectionHead accentClassName={ACCENT} label="[03] HIERARCHY" title="If you squint, can you still *read* it?" sub="A quick test designers use: blur the screen and see what survives. On the old dashboard almost every text layer was pure white, so nothing led. Try it." />
-            <SquintTest before={meta.before} after={meta.after} />
+            <SquintTest before={meta.heroBefore} after={meta.heroAfter} />
           </section>
 
           {/* Type, spacing, colour */}

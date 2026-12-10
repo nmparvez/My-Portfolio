@@ -23,10 +23,10 @@ export default function SquintTest({ before, after }: { before: string; after: s
       <div className="grid gap-6 md:grid-cols-2">
         {[
           { src: before, label: "BEFORE", alt: "Old HRX dashboard", note: "The big decorative charts take over. The numbers and actions HR actually needs dissolve into the navy." },
-          { src: after, label: "AFTER", alt: "Redesigned HRX dashboard", note: "The structure survives: page title, a row of four KPIs, then the chart and the action center. That's the order HR reads the page in." },
+          { src: after, label: "AFTER", alt: "Redesigned HRX dashboard", note: "The structure survives: page title, a row of four KPIs, then the attendance trend and the leave overview. That's the order HR reads the page in." },
         ].map((s) => (
           <figure key={s.label} className="flex flex-col gap-3">
-            <div className="relative aspect-[1440/1413] overflow-hidden rounded-xl border border-line">
+            <div className="relative aspect-[1612/1166] overflow-hidden rounded-xl border border-line bg-[#D9D9D9]">
               <Image src={s.src} alt={s.alt} fill sizes="(min-width: 768px) 560px, 100vw" className="object-cover object-top transition-[filter] duration-700 motion-reduce:transition-none" style={{ filter: squint ? "blur(3.5px)" : "none" }} />
               <span className={`absolute left-3 top-3 rounded-full px-3 py-1 font-mono text-micro text-white ${s.label === "AFTER" ? "bg-[#1B71AE]" : "bg-black/60"}`}>{s.label}</span>
             </div>
