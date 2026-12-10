@@ -18,7 +18,7 @@ export const meta = {
   ],
   cover: `${IMG}/cover.webp`,
   heroBefore: `${IMG}/hero-before.webp`,
-  heroAfter: `${IMG}/hero-after.webp`,
+  heroAfter: `${IMG}/hero-after-v2.webp`,
   before: `${IMG}/old-dashboard.webp`,
   after: `${IMG}/v2-light.webp`,
 };
