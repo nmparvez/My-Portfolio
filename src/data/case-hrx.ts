@@ -113,7 +113,7 @@ export const colors = {
 export const system = [
   { label: "Text on a style", before: 0, after: 86, unit: "%" },
   { label: "Layers that are components", before: 2, after: 10, unit: "%" },
-  { label: "Layout using auto layout", before: 83, after: 92, unit: "%" },
+  { label: "Layout using auto layout", before: 34, after: 92, unit: "%" },
 ];
 
 export const decisions = [
