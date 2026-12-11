@@ -260,6 +260,7 @@ export default function SomriddhiCaseStudy() {
               </Reveal>
               <Reveal delay={0.1} className="flex flex-col rounded-xl border border-line bg-surface p-7">
                 <span className="pb-3 font-mono text-caption text-muted">TYPOGRAPHY · LATO + ROBOTO</span>
+                <div className="flex flex-1 flex-col justify-between">
                 {designSystem.type.map((t) => (
                   <div key={t.name} className="group dash-t flex items-baseline justify-between gap-4 py-3">
                     <span
@@ -271,6 +272,7 @@ export default function SomriddhiCaseStudy() {
                     <span className="shrink-0 font-mono text-micro text-muted">{t.spec}</span>
                   </div>
                 ))}
+                </div>
               </Reveal>
             </div>
           </section>
