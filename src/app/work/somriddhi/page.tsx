@@ -262,7 +262,7 @@ export default function SomriddhiCaseStudy() {
                 <span className="pb-3 font-mono text-caption text-muted">TYPOGRAPHY · LATO + ROBOTO</span>
                 <div className="flex flex-1 flex-col justify-between">
                 {designSystem.type.map((t) => (
-                  <div key={t.name} className="group dash-t flex items-baseline justify-between gap-4 py-3">
+                  <div key={t.name} className="group dash-t flex items-center justify-between gap-4 py-3">
                     <span
                       className="truncate transition-colors duration-300 group-hover:text-[#EC7323]"
                       style={{ fontSize: `min(${Math.min(t.size, 40)}px, 8vw)`, fontWeight: t.weight, lineHeight: 1.15, fontFamily: t.family === "heading" ? "Lato, var(--font-geist-sans), sans-serif" : "Roboto, var(--font-geist-sans), sans-serif" }}
