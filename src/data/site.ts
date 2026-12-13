@@ -30,9 +30,9 @@ export const nav = [
 
 export const stats = [
   { value: 4, suffix: "+", label: "Years designing products" },
-  { value: 12, suffix: "+", label: "Products & modules designed" },
-  { value: 3, suffix: "", label: "Enterprise clients" },
-  { value: 18, suffix: "K+", label: "Telecom towers on Power Genie" },
+  { value: 50, suffix: "+", label: "Products & modules designed" },
+  { value: 4, suffix: "", label: "Industries served" },
+  { value: 30, suffix: "×", label: "Faster vendor payments" },
 ];
 
 export const about = {
