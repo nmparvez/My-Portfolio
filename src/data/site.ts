@@ -57,7 +57,7 @@ export const services = [
   { title: "Mobile app design", body: "Field-ready mobile experiences — like Power Genie for 18,000+ telecom towers — designed for real-world use." },
 ];
 
-export type Category = "Enterprise" | "HR SaaS" | "Mobile" | "B2B" | "CMS" | "Personal";
+export type Category = "Enterprise" | "HR SaaS" | "Mobile" | "B2B" | "CMS" | "Web" | "Personal";
 
 export type Project = {
   title: string;
@@ -76,25 +76,40 @@ export type Project = {
   imageAlt?: string;
 };
 
-export const allProjects: Project[] = [
+const projectList: Project[] = [
   { title: "Ghuri — Travel app", desc: "AI-first travel app concept for Bangladesh: stays, flights, cars and boats planned in one message", year: "2026", tags: ["Concept", "Mobile", "AI"], tint: "#E6ECEA", categories: ["Mobile", "Personal"], href: "/work/ghuri", image: "/projects/ghuri/shot-ai.webp", imageAlt: "Ghuri travel app — home, AI chat and trip plan screens" },
   { title: "attendX — Attendance & Leave", desc: "Location-verified check-in, leave approvals and an HR dashboard — deployed for ActionAid Bangladesh", year: "2025", tags: ["ActionAid Bangladesh", "Attendance", "UX/UI"], tint: "#F7F1F1", categories: ["HR SaaS", "Enterprise", "Mobile"], featured: true, href: "/work/actionaid-erp", image: "/projects/actionaid/app-mockup.webp", imageAlt: "attendX mobile app for ActionAid — splash, log in, Day In and Day Out screens" },
   { title: "ActionAid Payroll System", desc: "Payroll for a distributed NGO workforce — compensation, approvals, disbursement and reconciliation in one flow", year: "2025", tags: ["ActionAid Bangladesh", "Payroll", "Enterprise"], tint: "#E9ECE9", categories: ["Enterprise", "HR SaaS"], featured: true, href: "/work/actionaid-payroll", image: "/projects/actionaid-payroll/cover.webp", imageAlt: "ActionAid Payroll Management System dashboard on a laptop" },
-  { title: "ActionAid ERP Suite", desc: "Case management and procurement with multi-step, multi-role approval workflows", year: "2025", tags: ["ActionAid Bangladesh", "ERP", "UX/UI"], tint: "#DCE5E0", categories: ["Enterprise"] },
+  { title: "ActionAid ERP Suite", desc: "Procurement and ERP modules with multi-step, multi-role approval workflows", year: "2025", tags: ["ActionAid Bangladesh", "ERP", "UX/UI"], tint: "#DCE5E0", categories: ["Enterprise"] },
+  { title: "AAB — Case Management System", desc: "Case intake, assignment, tracking and resolution workflows for ActionAid Bangladesh", year: "2025", tags: ["ActionAid Bangladesh", "Case management", "UX/UI"], tint: "#E4ECE6", categories: ["Enterprise"] },
   { title: "Power Genie — Field Ops", desc: "Ride-hailing-style field operations for 18,000+ telecom towers. Vendor payments: 60 days → 2 days.", year: "2025", tags: ["Edotco", "IoT · Field ops", "UX/UI"], tint: "#E2E0EE", categories: ["Enterprise", "Mobile"], featured: true },
   { title: "HRx — HR SaaS", desc: "Redesigned the HR dashboard: one sidebar, a real type scale, spacing and colour system, light + dark", year: "2025", tags: ["UpscaleBD", "HR SaaS", "Redesign"], tint: "#E8F1F8", categories: ["HR SaaS", "Enterprise"], featured: true, href: "/work/hrx", image: "/projects/hrx/card-v3.webp", imageAlt: "Redesigned HRX HR dashboard" },
   { title: "DigiGO — HRMS", desc: "Sheba Platform's HR system: employee app, HR panel and management dashboard. Took it over from MVP to owner", year: "2025", tags: ["Sheba Platform", "HRMS", "Web + Mobile"], tint: "#E9EBF2", categories: ["HR SaaS", "Enterprise", "Mobile"], href: "/work/digigo", image: "/projects/digigo/banner-app.webp", imageAlt: "DigiGO app splash, home and attendance screens" },
-  { title: "BSRM Dealer Management", desc: "Dealer onboarding, payment tracking & operations workflows", year: "2025", tags: ["BSRM", "B2B", "UX/UI"], tint: "#EFE3D9", categories: ["B2B", "Enterprise"] },
+  { title: "Dealer Management System — BSRM", desc: "Dealer onboarding, payment tracking and operations workflows", year: "2025", tags: ["BSRM", "B2B", "UX/UI"], tint: "#EFE3D9", categories: ["B2B", "Enterprise"] },
   { title: "Somriddhi LMS", desc: "Course marketplace + LMS with learner app, instructor, corporate and admin workspaces", year: "2026", tags: ["UpscaleBD", "EdTech", "Web + Mobile"], tint: "#1E2532", categories: ["B2B", "Mobile"], href: "/work/somriddhi", image: "/projects/somriddhi/cover.webp", imageAlt: "Somriddhi logo in Bangla script" },
-  { title: "Sheba Platform HR & Ops tools", desc: "Pulse ticketing, Bondhu income platform, workforce scheduling and vendor management", year: "2025", tags: ["Sheba Platform", "Internal tools", "UX/UI"], tint: "#E8EDFF", categories: ["HR SaaS", "Enterprise"] },
+  { title: "Sheba Pulse — Ticket Management", desc: "Ticket management system for Sheba Platform", year: "2025", tags: ["Sheba Platform", "Ticketing", "UX/UI"], tint: "#E8EDFF", categories: ["Enterprise"] },
+  { title: "s-Home — Sheba Platform", desc: "s-Home product for Sheba Platform", year: "2025", tags: ["Sheba Platform", "UX/UI"], tint: "#EDE8F7", categories: ["B2B"] },
+  { title: "Disbursement System — Sheba Platform", desc: "Disbursement system for Sheba Platform", year: "2025", tags: ["Sheba Platform", "Fintech", "UX/UI"], tint: "#E4EFEA", categories: ["Enterprise"] },
+  { title: "Sheba Platform HR & Ops tools", desc: "Bondhu income platform, workforce scheduling and vendor management", year: "2025", tags: ["Sheba Platform", "Internal tools", "UX/UI"], tint: "#EAF0FF", categories: ["HR SaaS", "Enterprise"] },
+  { title: "Retail Scape — Sales Management", desc: "Sales management system", year: "2025", tags: ["Sales", "B2B", "UX/UI"], tint: "#F2EEE3", categories: ["B2B", "Enterprise"] },
+  { title: "HealthcareX — Personal Healthcare App", desc: "Personal healthcare app", year: "2025", tags: ["Healthcare", "Mobile", "UX/UI"], tint: "#E3EFF2", categories: ["Mobile"] },
+  { title: "UpscaleBD — Agency Website", desc: "Website for UpscaleBD, the agency I design for", year: "2025", tags: ["UpscaleBD", "Website", "UI"], tint: "#EEF0F4", categories: ["Web"] },
   { title: "ERP & workflow screens", desc: "ERP and workflow-management screens, responsive dashboards and mobile views", year: "2024", tags: ["MAAC", "ERP", "UX audit"], tint: "#EEF3E2", categories: ["Enterprise"] },
   { title: "CMS & admin platforms", desc: "Content, media, forms, events, donors and e-commerce admin for a US company", year: "2023—24", tags: ["KLwebco", "CMS", "Dashboards"], tint: "#F3EDE4", categories: ["CMS"] },
   { title: "Zahraan — Prayer app", desc: "Location-based prayer times, Quran with audio, mosque finder and expense tracking", year: "2025", tags: ["Personal project", "Mobile", "UI"], tint: "#E6F0F0", categories: ["Mobile", "Personal"] },
 ];
 
+/** Case studies (projects with a page) always come first, client work before concepts; the rest keep their order below. */
+const isConcept = (p: Project) => p.tags.includes("Concept");
+export const allProjects: Project[] = [
+  ...projectList.filter((p) => p.href && !isConcept(p)),
+  ...projectList.filter((p) => p.href && isConcept(p)),
+  ...projectList.filter((p) => !p.href),
+];
+
 export const projects: Project[] = allProjects.filter((p) => p.featured);
 
-export const categories: ("All" | Category)[] = ["All", "Enterprise", "HR SaaS", "Mobile", "B2B", "CMS", "Personal"];
+export const categories: ("All" | Category)[] = ["All", "Enterprise", "HR SaaS", "Mobile", "B2B", "CMS", "Web", "Personal"];
 
 export const workplaces = [
   { name: "UpscaleBD Ltd.", meta: "UX DESIGNER · 2025—NOW", body: "Sole product designer for SaaS & enterprise products across NGO, telecom, manufacturing and HR." },
