@@ -8,7 +8,6 @@ export const profile = {
   // Rotates in the hero pill (first one is shown first and used for screen readers)
   roles: ["Product Designer", "UX Designer", "UI Designer", "UX Researcher", "Workflow Designer", "Interaction Designer"],
   tag: "PRODUCT DESIGNER (UX/UI) — SAAS, HRMS & ERP",
-  status: "Open to work · Remote / Hybrid",
   email: "hello.nadim.uiux@gmail.com",
   linkedin: "https://www.linkedin.com/in/nadim-mahmud-parvez/",
   cv: "/Nadim_Mahmud_Parvez_CV.pdf",

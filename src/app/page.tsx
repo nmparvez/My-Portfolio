@@ -50,13 +50,6 @@ function Nav() {
           ))}
         </nav>
         <div className="flex items-center gap-4">
-          <span className="hidden items-center gap-2 rounded-full border border-line px-3.5 py-2 font-mono text-xs text-muted lg:inline-flex">
-            <span className="relative flex size-2">
-              <span className="absolute inline-flex size-full animate-ping rounded-full bg-online opacity-60" />
-              <span className="relative inline-flex size-2 rounded-full bg-online" />
-            </span>
-            {profile.status}
-          </span>
           <Button href="#contact">Let&apos;s talk</Button>
         </div>
       </div>
