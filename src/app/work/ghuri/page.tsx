@@ -16,6 +16,15 @@ import ShotStrip from "@/components/case/ghuri/ShotStrip";
 export const metadata: Metadata = {
   title: "Ghuri travel app concept · Case study · Nadim Mahmud Parvez",
   description: meta.intro,
+  alternates: { canonical: "/work/ghuri" },
+  openGraph: {
+    title: "Ghuri AI travel app concept — case study",
+    description: meta.intro,
+    url: "/work/ghuri",
+    type: "article",
+    images: [{ url: "/og/ghuri.jpg", width: 1200, height: 627, alt: "Ghuri AI travel app concept — case study" }],
+  },
+  twitter: { card: "summary_large_image", images: ["/og/ghuri.jpg"] },
 };
 
 const SECTION = "dash-b px-6 py-20 sm:px-10 lg:px-16 lg:py-section";

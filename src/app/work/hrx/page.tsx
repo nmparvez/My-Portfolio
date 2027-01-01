@@ -15,6 +15,15 @@ import { ColorCompare, SpacingCompare, SystemMeters, TypeCompare } from "@/compo
 export const metadata: Metadata = {
   title: "HRX dashboard redesign · Case study · Nadim Mahmud Parvez",
   description: meta.intro,
+  alternates: { canonical: "/work/hrx" },
+  openGraph: {
+    title: "HRX HR dashboard redesign — case study",
+    description: meta.intro,
+    url: "/work/hrx",
+    type: "article",
+    images: [{ url: "/og/hrx.jpg", width: 1200, height: 627, alt: "HRX HR dashboard redesign — case study" }],
+  },
+  twitter: { card: "summary_large_image", images: ["/og/hrx.jpg"] },
 };
 
 const SECTION = "dash-b px-6 py-20 sm:px-10 lg:px-16 lg:py-section";

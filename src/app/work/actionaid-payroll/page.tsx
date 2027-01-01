@@ -20,6 +20,15 @@ const GREEN_ACCENT = "font-serif italic text-[#0A8475] text-[1.14em] tracking-no
 export const metadata: Metadata = {
   title: "ActionAid Payroll Management System · Case study · Nadim Mahmud Parvez",
   description: meta.intro,
+  alternates: { canonical: "/work/actionaid-payroll" },
+  openGraph: {
+    title: "ActionAid Payroll Management System — case study",
+    description: meta.intro,
+    url: "/work/actionaid-payroll",
+    type: "article",
+    images: [{ url: "/og/actionaid-payroll.jpg", width: 1200, height: 627, alt: "ActionAid Payroll Management System — case study" }],
+  },
+  twitter: { card: "summary_large_image", images: ["/og/actionaid-payroll.jpg"] },
 };
 
 const SECTION = "dash-b px-6 py-20 sm:px-10 lg:px-16 lg:py-section";

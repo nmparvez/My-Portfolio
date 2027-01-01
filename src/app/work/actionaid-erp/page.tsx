@@ -16,6 +16,15 @@ import { caseIcons } from "@/components/case/icons";
 export const metadata: Metadata = {
   title: "attendX for ActionAid — Attendance & Leave · Case study · Nadim Mahmud Parvez",
   description: meta.intro,
+  alternates: { canonical: "/work/actionaid-erp" },
+  openGraph: {
+    title: "attendX for ActionAid — Attendance & Leave case study",
+    description: meta.intro,
+    url: "/work/actionaid-erp",
+    type: "article",
+    images: [{ url: "/og/actionaid-erp.jpg", width: 1200, height: 627, alt: "attendX for ActionAid — Attendance & Leave case study" }],
+  },
+  twitter: { card: "summary_large_image", images: ["/og/actionaid-erp.jpg"] },
 };
 
 const SECTION = "dash-b px-6 py-20 sm:px-10 lg:px-16 lg:py-section";

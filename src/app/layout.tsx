@@ -15,6 +15,7 @@ const instrumentSerif = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://nadimuiux.vercel.app"),
   title: "Nadim Mahmud Parvez — Product Designer (UX/UI)",
   description:
     "Product Designer with 4+ years turning complex enterprise workflows into simple products — HRMS, ERP, SaaS and field-ops for ActionAid, BSRM, Edotco and Sheba.",

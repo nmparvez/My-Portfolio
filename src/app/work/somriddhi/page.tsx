@@ -21,6 +21,15 @@ import PhoneTabs from "@/components/case/somriddhi/PhoneTabs";
 export const metadata: Metadata = {
   title: "Somriddhi LMS · Case study · Nadim Mahmud Parvez",
   description: meta.intro,
+  alternates: { canonical: "/work/somriddhi" },
+  openGraph: {
+    title: "Somriddhi LMS — case study",
+    description: meta.intro,
+    url: "/work/somriddhi",
+    type: "article",
+    images: [{ url: "/og/somriddhi.jpg", width: 1200, height: 627, alt: "Somriddhi LMS — case study" }],
+  },
+  twitter: { card: "summary_large_image", images: ["/og/somriddhi.jpg"] },
 };
 
 const SECTION = "dash-b px-6 py-20 sm:px-10 lg:px-16 lg:py-section";

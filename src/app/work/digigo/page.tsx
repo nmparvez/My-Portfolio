@@ -15,6 +15,15 @@ import { AttendancePicker, ExpensePicker } from "@/components/case/digigo/ModePi
 export const metadata: Metadata = {
   title: "DigiGO HRMS · Case study · Nadim Mahmud Parvez",
   description: meta.intro,
+  alternates: { canonical: "/work/digigo" },
+  openGraph: {
+    title: "DigiGO HRMS for Sheba Platform — case study",
+    description: meta.intro,
+    url: "/work/digigo",
+    type: "article",
+    images: [{ url: "/og/digigo.jpg", width: 1200, height: 627, alt: "DigiGO HRMS for Sheba Platform — case study" }],
+  },
+  twitter: { card: "summary_large_image", images: ["/og/digigo.jpg"] },
 };
 
 const SECTION = "dash-b px-6 py-20 sm:px-10 lg:px-16 lg:py-section";
