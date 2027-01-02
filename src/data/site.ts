@@ -138,7 +138,13 @@ export const skillPhases: SkillPhase[] = [
   { title: "Validate", blurb: "Check it works, then hand it over cleanly.", icon: "check", items: ["Usability reviews", "Design QA", "Developer handoff"] },
 ];
 
-export const productAreas = ["HRMS", "ERP", "Payroll", "Procurement", "Case management", "Dealer management", "CMS", "SaaS dashboards", "B2B & B2C"];
+// Each area maps to real work: EdTech = Somriddhi, Healthcare = HealthcareX, AI & LLM = Ghuri,
+// FinTech = payroll + Sheba disbursement, Field ops = Power Genie, Travel = Ghuri, Sales = Retail Scape, Ticketing = Sheba Pulse.
+export const productAreas = [
+  "HRMS", "EdTech", "ERP", "Healthcare", "Payroll", "AI & LLM apps", "Procurement", "FinTech", "Case management",
+  "Field operations", "Dealer management", "Travel", "CMS", "Sales management", "SaaS dashboards", "Ticketing",
+  "Attendance & leave", "B2B & B2C",
+];
 
 // Tool logos live in /public/logos (exported from the Figma "Logos" frame).
 export const tools: { name: string; logo: string }[] = [
