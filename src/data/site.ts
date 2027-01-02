@@ -139,11 +139,11 @@ export const skillPhases: SkillPhase[] = [
 ];
 
 // Each area maps to real work: EdTech = Somriddhi, Healthcare = HealthcareX, AI & LLM = Ghuri,
-// FinTech = payroll + Sheba disbursement, Field ops = Power Genie, Travel = Ghuri, Sales = Retail Scape, Ticketing = Sheba Pulse.
+// FinTech = payroll + Sheba disbursement, E-commerce + Logistics = stated by Nadim, Field ops = Power Genie, Travel = Ghuri, Sales = Retail Scape, Ticketing = Sheba Pulse.
 export const productAreas = [
   "HRMS", "EdTech", "ERP", "Healthcare", "Payroll", "AI & LLM apps", "Procurement", "FinTech", "Case management",
   "Field operations", "Dealer management", "Travel", "CMS", "Sales management", "SaaS dashboards", "Ticketing",
-  "Attendance & leave", "B2B & B2C",
+  "Attendance & leave", "E-commerce", "B2B & B2C", "Logistics",
 ];
 
 // Tool logos live in /public/logos (exported from the Figma "Logos" frame).
