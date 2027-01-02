@@ -7,7 +7,7 @@ export const profile = {
   role: "Product Designer",
   // Rotates in the hero pill (first one is shown first and used for screen readers)
   roles: ["Product Designer", "UX Designer", "UI Designer", "UX Researcher", "Workflow Designer", "Interaction Designer"],
-  tag: "PRODUCT DESIGNER (UX/UI) — SAAS, HRMS & ERP",
+  tag: "AI-FIRST PRODUCT DESIGNER (UX/UI) — SAAS, HRMS & ERP",
   email: "hello.nadim.uiux@gmail.com",
   linkedin: "https://www.linkedin.com/in/nadim-mahmud-parvez/",
   cv: "/Nadim_Mahmud_Parvez_CV.pdf",
