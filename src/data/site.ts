@@ -4,15 +4,15 @@ export const profile = {
   name: "Nadim Mahmud Parvez",
   shortName: "Nadim",
   logo: "nadim.",
-  role: "Product Designer",
+  role: "AI-first Product Designer",
   // Rotates in the hero pill (first one is shown first and used for screen readers)
-  roles: ["Product Designer", "UX Designer", "UI Designer", "UX Researcher", "Workflow Designer", "Interaction Designer"],
+  roles: ["Product Designer", "AI-First Designer", "UX Designer", "UI Designer", "UX Researcher", "Workflow Designer", "Interaction Designer"],
   tag: "AI-FIRST PRODUCT DESIGNER (UX/UI) — SAAS, HRMS & ERP",
   email: "hello.nadim.uiux@gmail.com",
   linkedin: "https://www.linkedin.com/in/nadim-mahmud-parvez/",
   cv: "/Nadim_Mahmud_Parvez_CV.pdf",
   intro:
-    "4+ years turning complex enterprise workflows into simple products — for ActionAid, BSRM, Edotco and Sheba. Currently the sole product designer at UpscaleBD.",
+    "4+ years turning complex enterprise workflows into simple products — for ActionAid, BSRM, Edotco and Sheba. Currently the sole product designer at UpscaleBD, using AI to move faster from research to handoff.",
   socials: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/nadim-mahmud-parvez/" },
     { label: "Dribbble", href: "#" },
@@ -36,8 +36,8 @@ export const stats = [
 
 export const about = {
   paragraphs: [
-    "I’m Nadim — a Product Designer (UX/UI) with 4+ years of experience designing SaaS and enterprise products for NGO, telecom, manufacturing and HR clients: HRMS, ERP, payroll, procurement, case management and field operations.",
-    "I own design end to end — requirement analysis and user research, user flows and information architecture, wireframes, high-fidelity UI, interactive prototypes, then developer handoff and design QA. I work directly with operations managers, PMs and developers.",
+    "I’m Nadim — an AI-first Product Designer (UX/UI) with 4+ years of experience designing SaaS and enterprise products for NGO, telecom, manufacturing and HR clients: HRMS, ERP, payroll, procurement, case management and field operations.",
+    "I own design end to end — requirement analysis and user research, user flows and information architecture, wireframes, high-fidelity UI, interactive prototypes, then developer handoff and design QA. I work directly with operations managers, PMs and developers, and use AI tools like Claude and ChatGPT to speed up research, iteration and prototyping.",
   ],
   facts: [
     { label: "BASED IN", value: "Rajshahi, Bangladesh" },
@@ -122,7 +122,7 @@ export const workplaces = [
 ];
 
 export const experience = [
-  { dates: "Jan 2025 — Present", current: true, role: "UX Designer", company: "UpscaleBD Ltd. · Dhaka · Hybrid", body: "Sole UX/Product Designer for SaaS and enterprise products across NGO, telecom, manufacturing and HR — owning design from research to dev handoff. Key work: ActionAid ERP suite, HRx / DigiGO / attendX, Power Genie for Edotco, BSRM DMS and Sheba Platform HR tools." },
+  { dates: "Jan 2025 — Present", current: true, role: "UX Designer", company: "UpscaleBD Ltd. · Dhaka · Hybrid", body: "Sole UX/Product Designer for SaaS and enterprise products across NGO, telecom, manufacturing and HR — owning design from research to dev handoff. Key work: ActionAid ERP suite, HRx / DigiGO / attendX, Power Genie for Edotco, BSRM DMS and Sheba Platform HR tools. Uses AI tools daily to speed up research, iteration and handoff." },
   { dates: "Oct 2024 — Dec 2024", current: false, role: "UX Designer", company: "Market Access Analytics & Consulting (MAAC) · Remote", body: "Designed ERP and workflow-management screens, responsive dashboards and mobile views. Ran usability reviews and reworked IA and navigation to cut complexity." },
   { dates: "Mar 2023 — Aug 2024", current: false, role: "Junior UX Designer", company: "KLwebco · Dhaka (US company branch)", body: "Designed CMS platforms, dashboards and admin interfaces for content, media, forms, events, donors and e-commerce. Optimised user flows, wireframes and prototypes." },
   { dates: "Jan 2022 — Nov 2022", current: false, role: "UX Designer (Intern)", company: "UI Crafts · Remote", body: "Designed web and mobile interfaces in Figma — wireframes, user flows and responsive layouts — alongside senior designers and developers." },

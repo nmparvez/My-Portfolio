@@ -5,7 +5,7 @@ import { Button, SectionLabel } from "@/components/ui";
 import WorkExplorer from "@/components/WorkExplorer";
 
 export const metadata: Metadata = {
-  title: "Work — Nadim Mahmud Parvez",
+  title: "Work — Nadim Mahmud Parvez, AI-First Product Designer",
   description: "Every product I've designed — enterprise ERP, HR SaaS, field-ops, B2B and CMS platforms.",
 };
 
