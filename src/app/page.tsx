@@ -20,7 +20,7 @@ export default function Home() {
           <About />
           <WhatIDo />
           <SelectedWork />
-          <WhereIWorked />
+          {/* <WhereIWorked /> — hidden for now; restore this line to show it again */}
           <Experience />
           <Skills />
           <AiTools />
@@ -241,7 +241,7 @@ function WhereIWorked() {
 function Experience() {
   return (
     <section id="experience" className={`dash-b flex flex-col gap-12 ${SECTION}`}>
-      <SectionHead label="[05] EXPERIENCE" title="Where I’ve been *designing*." />
+      <SectionHead label="[04] EXPERIENCE" title="Where I’ve been *designing*." />
       <ol>
         {experience.map((j) => (
           <Reveal key={j.dates} y={16}>
@@ -267,7 +267,7 @@ function Experience() {
 function Skills() {
   return (
     <section className={`dash-b flex flex-col gap-12 ${SECTION}`}>
-      <SectionHead label="[06] SKILLS" title="What I *bring* to the table." />
+      <SectionHead label="[05] SKILLS" title="What I *bring* to the table." />
       <div className="grid gap-6 md:grid-cols-2">
         {skills.map((g, i) => (
           <Reveal key={g.title} delay={i * 0.1} className="flex flex-col gap-[18px] rounded-xl border border-line bg-surface p-7">
@@ -287,7 +287,7 @@ function AiTools() {
   return (
     <section className={`dash-b flex flex-col gap-14 ${SECTION}`}>
       <div className="flex flex-col gap-4">
-        <span className="w-fit rounded bg-accent px-2.5 py-1 font-mono text-caption text-white">[07] AI &amp; TOOLS</span>
+        <span className="w-fit rounded bg-accent px-2.5 py-1 font-mono text-caption text-white">[06] AI &amp; TOOLS</span>
         <h2 className="max-w-[820px] text-[40px] font-medium sm:text-h2">
           AI is part of how I <span className="text-[#9A9A93]">design &amp; build</span>, every day.
         </h2>
@@ -314,7 +314,7 @@ function AiTools() {
 function Process() {
   return (
     <section className={`dash-b flex flex-col gap-14 ${SECTION}`}>
-      <SectionHead label="[08] HOW I WORK" title="*Clarity* first, pixels second." />
+      <SectionHead label="[07] HOW I WORK" title="*Clarity* first, pixels second." />
       <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-0">
         {process.map((s, i) => (
           <Reveal key={s.title} delay={i * 0.1} className="dash-t flex flex-col gap-3 pr-7 pt-7">
@@ -332,7 +332,7 @@ function Process() {
 function Education() {
   return (
     <section className={`dash-b flex flex-col gap-12 ${SECTION}`}>
-      <SectionHead label="[09] EDUCATION & TRAINING" title="Always *learning*." />
+      <SectionHead label="[08] EDUCATION & TRAINING" title="Always *learning*." />
       <div className="grid gap-6 md:grid-cols-2">
         <Reveal className="flex flex-col items-start gap-3.5 rounded-xl border border-line bg-surface p-7">
           <span className="font-mono text-caption text-accent">EDUCATION</span>
