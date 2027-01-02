@@ -1,11 +1,12 @@
 import {
-  about, education, experience, nav, process, profile, projects, services, skills, stats, tools, workplaces,
+  about, education, experience, nav, process, productAreas, profile, projects, services, skillPhases, stats, tools, workplaces,
 } from "@/data/site";
 import { AnimatedText, Counter, Reveal, RotatingWords, Stagger, StaggerItem } from "@/components/motion";
 import { Button, Chip, SectionHead, SectionLabel } from "@/components/ui";
 import Image from "next/image";
 import CopyEmail from "@/components/CopyEmail";
 import ProjectCard from "@/components/ProjectCard";
+import { AreaMarquee, SkillPhases } from "@/components/SkillsBoard";
 
 const SECTION = "px-6 py-20 sm:px-10 lg:px-16 lg:py-section";
 
@@ -268,15 +269,10 @@ function Skills() {
   return (
     <section className={`dash-b flex flex-col gap-12 ${SECTION}`}>
       <SectionHead label="[05] SKILLS" title="What I *bring* to the table." />
-      <div className="grid gap-6 md:grid-cols-2">
-        {skills.map((g, i) => (
-          <Reveal key={g.title} delay={i * 0.1} className="flex flex-col gap-[18px] rounded-xl border border-line bg-surface p-7">
-            <span className="font-mono text-caption text-accent">{g.title}</span>
-            <div className="flex flex-wrap gap-2">
-              {g.items.map((s) => <Chip key={s} tone="soft">{s}</Chip>)}
-            </div>
-          </Reveal>
-        ))}
+      <SkillPhases phases={skillPhases} />
+      <div className="-mx-6 flex flex-col gap-5 sm:-mx-10 lg:-mx-16">
+        <span className="px-6 font-mono text-caption text-accent sm:px-10 lg:px-16">PRODUCT AREAS I&apos;VE DESIGNED FOR</span>
+        <AreaMarquee areas={productAreas} />
       </div>
     </section>
   );

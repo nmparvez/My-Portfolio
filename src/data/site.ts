@@ -128,10 +128,17 @@ export const experience = [
   { dates: "Jan 2022 — Nov 2022", current: false, role: "UX Designer (Intern)", company: "UI Crafts · Remote", body: "Designed web and mobile interfaces in Figma — wireframes, user flows and responsive layouts — alongside senior designers and developers." },
 ];
 
-export const skills = [
-  { title: "DESIGN", items: ["UX design", "UI design", "UX audit", "Workflow analysis", "User journey mapping", "Information architecture", "User flows", "Wireframing", "Prototyping", "Usability reviews", "Responsive web", "Mobile app design", "UI patterns"] },
-  { title: "PRODUCT AREAS", items: ["HRMS", "ERP", "Payroll", "Procurement", "Case management", "Dealer management", "CMS", "SaaS dashboards", "B2B & B2C"] },
+export type SkillPhase = { title: string; blurb: string; icon: "search" | "network" | "pen" | "check"; items: string[] };
+
+// Skills grouped by where they sit in my process. Items starting with "AI" get the dark ✦ chip.
+export const skillPhases: SkillPhase[] = [
+  { title: "Understand", blurb: "Find out how the work really happens.", icon: "search", items: ["Workflow analysis", "User journey mapping", "UX audit", "AI-assisted research"] },
+  { title: "Structure", blurb: "Give complex, multi-role work a clear shape.", icon: "network", items: ["Information architecture", "User flows", "Wireframing", "UI patterns"] },
+  { title: "Design", blurb: "Turn the structure into build-ready screens.", icon: "pen", items: ["UX design", "UI design", "Prototyping", "Mobile app design", "Responsive web", "AI prototyping"] },
+  { title: "Validate", blurb: "Check it works, then hand it over cleanly.", icon: "check", items: ["Usability reviews", "Design QA", "Developer handoff"] },
 ];
+
+export const productAreas = ["HRMS", "ERP", "Payroll", "Procurement", "Case management", "Dealer management", "CMS", "SaaS dashboards", "B2B & B2C"];
 
 // Tool logos live in /public/logos (exported from the Figma "Logos" frame).
 export const tools: { name: string; logo: string }[] = [
